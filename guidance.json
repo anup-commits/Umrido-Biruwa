@@ -1,0 +1,706 @@
+{
+  "PV1": {
+    "sources": [
+      {
+        "title": "Apple scab",
+        "url": "https://extension.unh.edu/resource/apple-scab-fact-sheet",
+        "publisher": "extension.unh.edu"
+      }
+    ],
+    "en": {
+      "cause": "The apple scab fungus survives on fallen leaves and spreads during wet spring weather.",
+      "symptoms": "Olive, velvety patches on leaves and rough dark scabs on fruit.",
+      "prevention": "Choose resistant varieties and prune for airflow.",
+      "management": "Collect fallen leaves and remove them from the orchard to reduce the next infection cycle."
+    },
+    "ne": {
+      "cause": "स्याउको स्क्याब गराउने ढुसी झरेका पातमा बाँच्छ र वसन्तको चिसो, ओसिलो मौसममा फैलिन्छ।",
+      "symptoms": "पातमा जैतुन रङका मखमली दाग र फलमा खस्रा काला खटिरा देखिन सक्छन्।",
+      "prevention": "प्रतिरोधी जात रोज्नुहोस् र हावा चल्ने गरी हाँगा छाँट्नुहोस्।",
+      "management": "झरेका पात बटुलेर बगैँचाबाट हटाउनुहोस्। यसले अर्को मौसमको सङ्क्रमण घटाउँछ।"
+    }
+  },
+  "PV2": {
+    "sources": [
+      {
+        "title": "Black rot of apple",
+        "url": "https://apples.extension.org/black-rot-of-apple/",
+        "publisher": "apples.extension.org"
+      }
+    ],
+    "en": {
+      "cause": "A fungus persists in dead wood and shrivelled fruit.",
+      "symptoms": "Leaf spots with purple edges and tan centres, dark fruit rot and dead bark.",
+      "prevention": "Keep trees vigorous and avoid injuring the bark.",
+      "management": "Remove dried fruit from the tree and ground. Prune dead branches in dry weather."
+    },
+    "ne": {
+      "cause": "सुकेका हाँगा र खुम्चिएका फलमा बाँचेको ढुसीबाट रोग फैलिन्छ।",
+      "symptoms": "पातमा बैजनी किनारा र फिक्का बीच भएका दाग, फलमा कालो कुहिने भाग र बोक्रामा सुकेका घाउ देखिन्छन्।",
+      "prevention": "बोटको स्याहार गर्नुहोस् र बोक्रामा चोट लाग्न नदिनुहोस्।",
+      "management": "बोट र भुइँका सुकेका फल हटाउनुहोस्। सुख्खा मौसममा मरेका हाँगा छाँट्नुहोस्।"
+    }
+  },
+  "PV3": {
+    "sources": [
+      {
+        "title": "Rust of Apple",
+        "url": "https://fruitscout.mgcafe.uky.edu/rust-apple",
+        "publisher": "fruitscout.mgcafe.uky.edu"
+      },
+      {
+        "title": "Cedar-apple rust",
+        "url": "https://mortonarb.org/plant-and-protect/tree-plant-care/plant-care-resources/cedar-apple-rust/",
+        "publisher": "mortonarb.org"
+      }
+    ],
+    "en": {
+      "cause": "A rust fungus alternates between junipers and apples.",
+      "symptoms": "Bright orange spots above the leaf and tube-like structures beneath.",
+      "prevention": "Choose rust-resistant apple varieties where junipers grow nearby.",
+      "management": "Check nearby junipers. Where practical, prune out rust galls before spring spore release."
+    },
+    "ne": {
+      "cause": "सिन्दुरे ढुसीको जीवनचक्र धुपी र स्याउमा पालैपालो पूरा हुन्छ।",
+      "symptoms": "पातमाथि सुन्तला रङका चम्किला थोप्ला र तल साना नलीजस्ता भाग देखिन्छन्।",
+      "prevention": "नजिक धुपी छ भने सिन्दुरे रोग सहने स्याउको जात रोज्नुहोस्।",
+      "management": "नजिकका धुपी जाँच्नुहोस्। सम्भव भए वसन्तमा बीजाणु फैलिनुअघि रोगले बनेका गाँठा भएका हाँगा हटाउनुहोस्।"
+    }
+  },
+  "PV7": {
+    "sources": [
+      {
+        "title": "Cherry powdery mildew",
+        "url": "https://ipm.ucanr.edu/agriculture/cherry/powdery-mildew/",
+        "publisher": "ipm.ucanr.edu"
+      },
+      {
+        "url": "https://treefruit.wsu.edu/disease-management/cherry-powdery-mildew/",
+        "title": "Cherry powdery mildew",
+        "publisher": "treefruit.wsu.edu"
+      }
+    ],
+    "en": {
+      "cause": "Powdery mildew fungi infect young cherry tissue, especially in humid, dense growth.",
+      "symptoms": "White powder on new leaves, curling edges and sometimes patches on fruit.",
+      "prevention": "Prune for airflow and avoid excessive shoot growth.",
+      "management": "Inspect low shoots and remove infected suckers. Ask a fruit specialist for a protection plan if fruit is affected."
+    },
+    "ne": {
+      "cause": "बाक्लो र ओसिलो ठाउँमा धुले ढुसीले चेरीका कलिला भागमा आक्रमण गर्छ।",
+      "symptoms": "कलिला पातमा सेतो धुलो, बटारिएका किनारा र कहिलेकाहीँ फलमा सेतो दाग देखिन्छ।",
+      "prevention": "हावा चल्ने गरी छाँट्नुहोस् र अनावश्यक पालुवा बाक्लिन नदिनुहोस्।",
+      "management": "तल्ला पालुवा जाँचेर सङ्क्रमित फेदीका मुना हटाउनुहोस्। फलमा पनि देखिए बागवानी प्राविधिकसँग सल्लाह लिनुहोस्।"
+    }
+  },
+  "PV8": {
+    "sources": [
+      {
+        "title": "Gray Leaf Spot",
+        "url": "https://cals.cornell.edu/field-crops/corn/diseases-of-corn/gray-leaf-spot",
+        "publisher": "cals.cornell.edu"
+      },
+      {
+        "title": "Gray leaf spot of corn",
+        "url": "https://extension.umn.edu/agriculture/crop-production/corn/gray-leaf-spot-on-corn",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Cercospora fungi survive on maize residue and spread in prolonged humidity.",
+      "symptoms": "Long grey or tan rectangles bounded by leaf veins.",
+      "prevention": "Rotate with a non-maize crop and choose a resistant hybrid.",
+      "management": "Check whether spots have reached leaves near the ear. Ask an agronomist to assess severity before considering a spray."
+    },
+    "ne": {
+      "cause": "मकैको अवशेषमा रहने सर्कोस्पोरा ढुसी लामो समय ओसिलो हुँदा फैलिन्छ।",
+      "symptoms": "पातका नसाबीच लामा आयताकार खरानी वा हल्का खैरा दाग देखिन्छन्।",
+      "prevention": "मकैपछि अर्को बाली लगाउनुहोस् र प्रतिरोधी जात रोज्नुहोस्।",
+      "management": "घोगानजिकका पातसम्म दाग पुगेको छ कि हेर्नुहोस्। छर्कने निर्णयअघि प्राविधिकबाट रोगको तीव्रता जँचाउनुहोस्।"
+    }
+  },
+  "PV9": {
+    "sources": [
+      {
+        "title": "Common Rust / Corn / Agriculture: Pest Management Guidelines / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/agriculture/corn/common-rust/",
+        "publisher": "ipm.ucanr.edu"
+      },
+      {
+        "title": "Common rust of corn",
+        "url": "https://extension.umn.edu/agriculture/crop-production/corn/common-rust-on-corn",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Wind carries spores of the common rust fungus.",
+      "symptoms": "Raised cinnamon-brown pustules on both leaf surfaces.",
+      "prevention": "Use resistant maize varieties and inspect young leaves regularly.",
+      "management": "Monitor light infections. If pustules spread rapidly on a susceptible variety, get a local assessment before spraying."
+    },
+    "ne": {
+      "cause": "हावाले मकैको सिन्दुरे रोगका बीजाणु फैलाउँछ।",
+      "symptoms": "पातका दुवैतिर दालचिनी रङका उठेका साना फोका देखिन्छन्।",
+      "prevention": "प्रतिरोधी जात लगाउनुहोस् र कलिला पात नियमित जाँच्नुहोस्।",
+      "management": "थोरै फोका भए निगरानी गर्नुहोस्। रोग सहन नसक्ने जातमा छिटो फैलिए छर्कनुअघि प्राविधिकलाई देखाउनुहोस्।"
+    }
+  },
+  "PV11": {
+    "sources": [
+      {
+        "title": "Northern Corn Leaf Blight",
+        "url": "https://cals.cornell.edu/field-crops/corn/diseases-of-corn/northern-corn-leaf-blight",
+        "publisher": "cals.cornell.edu"
+      },
+      {
+        "title": "Northern corn leaf blight",
+        "url": "https://extension.umn.edu/agriculture/crop-production/corn/northern-corn-leaf-blight",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "The northern leaf blight fungus survives in maize debris. Wet leaves favour infection.",
+      "symptoms": "Long, tapered grey-green lesions that turn brown.",
+      "prevention": "Choose a resistant hybrid and rotate away from maize.",
+      "management": "Check upper leaves before silking. Seek prompt advice if lesions are spreading at that stage."
+    },
+    "ne": {
+      "cause": "मकैका अवशेषमा ढुसी बाँच्छ। पात लामो समय भिजेमा रोग बढ्छ।",
+      "symptoms": "दुवै छेउ साँघुरिएका लामा खरानी–हरिया दाग पछि खैरा हुन्छन्।",
+      "prevention": "प्रतिरोधी जात छान्नुहोस् र अर्को मौसममा मकैको सट्टा फरक बाली लगाउनुहोस्।",
+      "management": "जुँगा निस्कनुअघि माथिल्ला पात जाँच्नुहोस्। त्यतिबेला दाग फैलिँदै छ भने छिट्टै प्राविधिकलाई देखाउनुहोस्।"
+    }
+  },
+  "PV12": {
+    "sources": [
+      {
+        "title": "Black Rot of Grape - Cooperative Extension: Insect Pests, Ticks and Plant Diseases - University of Maine Cooperative Extension",
+        "url": "https://extension.umaine.edu/ipm/ipddl/publications/5106e/",
+        "publisher": "extension.umaine.edu"
+      },
+      {
+        "title": "Grape black rot",
+        "url": "https://www.umass.edu/agriculture-food-environment/sites/ag.umass.edu/files/fact-sheets/pdf/grape_black_rot_fact_sheet_gr-001.pdf#page=2",
+        "publisher": "www.umass.edu"
+      }
+    ],
+    "en": {
+      "cause": "Black rot fungus survives in dried grapes and infected vine tissue.",
+      "symptoms": "Tan leaf spots with black dots and berries that shrivel into hard black fruit.",
+      "prevention": "Train vines so sunlight and air reach the bunches.",
+      "management": "Remove shrivelled bunches from vines and the ground. Prune infected canes."
+    },
+    "ne": {
+      "cause": "सुकेका अङ्गुर र सङ्क्रमित लहरामा कालो कुहिने ढुसी बाँच्छ।",
+      "symptoms": "पातका खैरा दागभित्र काला बिन्दु र खुम्चिएर कडा काला भएका दाना देखिन्छन्।",
+      "prevention": "घाम र हावा झुप्पासम्म पुग्ने गरी लहरा मिलाउनुहोस्।",
+      "management": "लहरा र भुइँबाट सुकेका झुप्पा हटाउनुहोस् र सङ्क्रमित हाँगा छाँट्नुहोस्।"
+    }
+  },
+  "PV13": {
+    "sources": [
+      {
+        "title": "Esca of grape",
+        "url": "https://ipm.ucanr.edu/agriculture/grape/esca-black-measles/",
+        "publisher": "ipm.ucanr.edu"
+      }
+    ],
+    "en": {
+      "cause": "Several wood-infecting fungi can enter pruning wounds.",
+      "symptoms": "Striped discolouration between leaf veins and small dark spots on grapes.",
+      "prevention": "Avoid pruning during rain. Discuss wound protection with a vineyard specialist.",
+      "management": "Mark suspect vines for trunk inspection. Sprays cannot cure established wood infections. Discuss renewal of affected wood."
+    },
+    "ne": {
+      "cause": "छाँटेका घाउबाट विभिन्न ढुसी काठभित्र पस्न सक्छन्।",
+      "symptoms": "नसाबीच धर्साजस्तो रङ फेरिन्छ र दानामा साना काला थोप्ला देखिन सक्छन्।",
+      "prevention": "वर्षामा नछाँट्नुहोस्। घाउ जोगाउने उपायबारे अङ्गुर प्राविधिकसँग सोध्नुहोस्।",
+      "management": "शङ्कास्पद लहरामा चिनो लगाएर मूल काण्ड जँचाउनुहोस्। छर्केर काठभित्रको रोग निको हुँदैन। रोगी भागको सट्टा नयाँ हाँगा हुर्काउनेबारे सल्लाह लिनुहोस्।"
+    }
+  },
+  "PV15": {
+    "sources": [
+      {
+        "title": "Leaf spots of grapes",
+        "url": "https://fruitscout.mgcafe.uky.edu/leaf-spots-grapes",
+        "publisher": "fruitscout.mgcafe.uky.edu"
+      }
+    ],
+    "en": {
+      "cause": "Leaf-spot fungi such as Pseudocercospora infect grape foliage.",
+      "symptoms": "Irregular brown patches that may merge or cause early leaf drop.",
+      "prevention": "Space and prune vines so leaves dry faster.",
+      "management": "Clear weeds that trap moisture. Monitor minor spots and request identification if leaves begin dropping."
+    },
+    "ne": {
+      "cause": "स्यूडोसर्कोस्पोरा जस्ता ढुसीले अङ्गुरको पातमा थोप्ले रोग गराउँछन्।",
+      "symptoms": "अनियमित खैरा दाग मिसिन सक्छन् र पात चाँडै झर्न सक्छ।",
+      "prevention": "पात छिटो सुक्ने गरी लहराबीच दूरी राख्नुहोस् र छाँट्नुहोस्।",
+      "management": "ओस थुन्ने झार हटाउनुहोस्। साना दागमा निगरानी गर्नुहोस् र पात झर्न थाले रोग पहिचान गराउनुहोस्।"
+    }
+  },
+  "PV16": {
+    "sources": [
+      {
+        "title": "Citrus greening",
+        "url": "https://www.aphis.usda.gov/plant-pests-diseases/citrus-diseases/citrus-greening-and-asian-citrus-psyllid",
+        "publisher": "www.aphis.usda.gov"
+      }
+    ],
+    "en": {
+      "cause": "Bacteria associated with citrus greening spread through citrus psyllids and infected planting material.",
+      "symptoms": "Uneven yellow blotches across the midrib and small, lopsided fruit that stays partly green.",
+      "prevention": "Use certified clean plants and do not move suspect budwood.",
+      "management": "There is no established cure. Ask the local plant health office for testing and guidance on infected trees and psyllids."
+    },
+    "ne": {
+      "cause": "सिट्रस सिल्ला कीरा र सङ्क्रमित रोपण सामग्रीबाट ग्रिनिङ रोगका जीवाणु फैलिन्छन्।",
+      "symptoms": "मूल नसाका दुईपट्टि नमिल्ने पहेँला धब्बा र आंशिक हरिया, साना, बाङ्गा फल देखिन्छन्।",
+      "prevention": "प्रमाणित स्वस्थ बिरुवा लगाउनुहोस् र शङ्कास्पद कलमी हाँगा नसार्नुहोस्।",
+      "management": "यसको निश्चित उपचार छैन। परीक्षण, सङ्क्रमित बोट र सिल्ला कीरा व्यवस्थापनका लागि स्थानीय कृषि कार्यालयमा सम्पर्क गर्नुहोस्।"
+    }
+  },
+  "PV17": {
+    "sources": [
+      {
+        "title": "Bacterial leaf spot of peach",
+        "url": "https://fruitscout.mgcafe.uky.edu/bacterial-leaf-spot-peach",
+        "publisher": "fruitscout.mgcafe.uky.edu"
+      }
+    ],
+    "en": {
+      "cause": "Xanthomonas bacteria spread in wind-driven rain.",
+      "symptoms": "Angular purple spots with yellow edges, small holes in leaves or pits on peaches.",
+      "prevention": "Choose tolerant varieties and use windbreaks on exposed sites.",
+      "management": "Improve airflow around trees. Have fruit lesions checked before planning any protective treatment."
+    },
+    "ne": {
+      "cause": "हावासँग आएको वर्षाले जान्थोमोनास जीवाणु फैलाउँछ।",
+      "symptoms": "पहेँलो घेरा भएका कोणीय बैजनी दाग, पातमा प्वाल वा आरुमा साना खाल्डा देखिन्छन्।",
+      "prevention": "रोग सहने जात लगाउनुहोस् र खुला ठाउँमा हावा छेक्ने बोट राख्नुहोस्।",
+      "management": "बोटवरिपरि हावा चल्ने बनाउनुहोस्। फलका दाग जँचाएर मात्र संरक्षणको उपाय रोज्नुहोस्।"
+    }
+  },
+  "PV19": {
+    "sources": [
+      {
+        "title": "Bacterial Spot of Pepper and Tomato",
+        "url": "https://content.ces.ncsu.edu/bacterial-spot-of-pepper-and-tomato",
+        "publisher": "content.ces.ncsu.edu"
+      },
+      {
+        "title": "Bacterial spot of tomato and pepper",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Xanthomonas bacteria spread from infected seed, seedlings and splashing water.",
+      "symptoms": "Small wet-looking spots turn dark. Fruit can develop raised rough scabs.",
+      "prevention": "Use clean seed and seedlings. Water the soil rather than the leaves.",
+      "management": "Avoid handling wet plants. Clean tools between plants and remove infected crop debris after harvest."
+    },
+    "ne": {
+      "cause": "सङ्क्रमित बीउ, बेर्ना र पानीको छिटाबाट जान्थोमोनास जीवाणु फैलन्छ।",
+      "symptoms": "पानीले भिजेजस्ता साना दाग पछि काला हुन्छन्। फलमा उठेका खस्रा खटिरा आउन सक्छन्।",
+      "prevention": "स्वस्थ बीउ र बेर्ना छान्नुहोस्। पात नभिजाई जरामा पानी दिनुहोस्।",
+      "management": "भिजेका बोट नचलाउनुहोस्। अर्को बोटमा जानुअघि औजार सफा गर्नुहोस् र बाली उठाएपछि सङ्क्रमित अवशेष हटाउनुहोस्।"
+    }
+  },
+  "PV29": {
+    "sources": [
+      {
+        "title": "Bacterial Spot of Pepper and Tomato",
+        "url": "https://content.ces.ncsu.edu/bacterial-spot-of-pepper-and-tomato",
+        "publisher": "content.ces.ncsu.edu"
+      },
+      {
+        "title": "Bacterial spot of tomato and pepper",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/bacterial-spot-of-tomato-and-pepper",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Xanthomonas bacteria spread from infected seed, seedlings and splashing water.",
+      "symptoms": "Small wet-looking spots turn dark. Fruit can develop raised rough scabs.",
+      "prevention": "Use clean seed and seedlings. Water the soil rather than the leaves.",
+      "management": "Avoid handling wet plants. Clean tools between plants and remove infected crop debris after harvest."
+    },
+    "ne": {
+      "cause": "सङ्क्रमित बीउ, बेर्ना र पानीको छिटाबाट जान्थोमोनास जीवाणु फैलन्छ।",
+      "symptoms": "पानीले भिजेजस्ता साना दाग पछि काला हुन्छन्। फलमा उठेका खस्रा खटिरा आउन सक्छन्।",
+      "prevention": "स्वस्थ बीउ र बेर्ना छान्नुहोस्। पात नभिजाई जरामा पानी दिनुहोस्।",
+      "management": "भिजेका बोट नचलाउनुहोस्। अर्को बोटमा जानुअघि औजार सफा गर्नुहोस् र बाली उठाएपछि सङ्क्रमित अवशेष हटाउनुहोस्।"
+    }
+  },
+  "PV21": {
+    "sources": [
+      {
+        "title": "Early Blight / Potato / Agriculture: Pest Management Guidelines / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/early-blight/",
+        "publisher": "ipm.ucanr.edu"
+      },
+      {
+        "title": "Early blight in tomato and potato",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Alternaria fungi survive in crop residue. Warm, damp conditions help them spread.",
+      "symptoms": "Older lower leaves develop brown spots with rings like a target, often surrounded by yellow.",
+      "prevention": "Rotate away from potato and tomato. Mulch to reduce soil splash.",
+      "management": "When foliage is dry, remove a few badly spotted lower leaves. Keep enough healthy foliage and check new growth."
+    },
+    "ne": {
+      "cause": "बालीका अवशेषमा रहने अल्टरनेरिया ढुसी न्यानो र ओसिलो मौसममा फैलिन्छ।",
+      "symptoms": "तल्ला पुराना पातमा एकभित्र अर्को घेरा भएका खैरा दाग र वरिपरि पहेँलोपन देखिन्छ।",
+      "prevention": "आलु र गोलभेँडापछि फरक परिवारको बाली लगाउनुहोस्। माटो उछिट्टिन नदिन छापो राख्नुहोस्।",
+      "management": "पात सुकेका बेला तलका धेरै दाग लागेका केही पात हटाउनुहोस्। पर्याप्त स्वस्थ पात जोगाउनुहोस् र नयाँ पालुवा जाँच्नुहोस्।"
+    }
+  },
+  "PV30": {
+    "sources": [
+      {
+        "title": "Early Blight / Tomato / Agriculture: Pest Management Guidelines / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/early-blight/",
+        "publisher": "ipm.ucanr.edu"
+      },
+      {
+        "title": "Early blight in tomato and potato",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/early-blight-in-tomato-and-potato",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Alternaria fungi survive in crop residue. Warm, damp conditions help them spread.",
+      "symptoms": "Older lower leaves develop brown spots with rings like a target, often surrounded by yellow.",
+      "prevention": "Rotate away from potato and tomato. Mulch to reduce soil splash.",
+      "management": "When foliage is dry, remove a few badly spotted lower leaves. Keep enough healthy foliage and check new growth."
+    },
+    "ne": {
+      "cause": "बालीका अवशेषमा रहने अल्टरनेरिया ढुसी न्यानो र ओसिलो मौसममा फैलिन्छ।",
+      "symptoms": "तल्ला पुराना पातमा एकभित्र अर्को घेरा भएका खैरा दाग र वरिपरि पहेँलोपन देखिन्छ।",
+      "prevention": "आलु र गोलभेँडापछि फरक परिवारको बाली लगाउनुहोस्। माटो उछिट्टिन नदिन छापो राख्नुहोस्।",
+      "management": "पात सुकेका बेला तलका धेरै दाग लागेका केही पात हटाउनुहोस्। पर्याप्त स्वस्थ पात जोगाउनुहोस् र नयाँ पालुवा जाँच्नुहोस्।"
+    }
+  },
+  "PV23": {
+    "sources": [
+      {
+        "title": "Late Blight / Potato / Agriculture: Pest Management Guidelines / UC Statewide IPM Program (UC IPM)",
+        "url": "https://ipm.ucanr.edu/agriculture/potato/late-blight/",
+        "publisher": "ipm.ucanr.edu"
+      },
+      {
+        "title": "Late blight of tomato and potato",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Phytophthora infestans, a water mould, spreads rapidly in cool, wet weather.",
+      "symptoms": "Rapidly enlarging, irregular wet-looking patches turn brown. White growth may appear beneath their edges in humidity.",
+      "prevention": "Use healthy planting material and remove volunteer potato plants and discarded tuber piles.",
+      "management": "Contact a crop specialist today. Avoid moving wet foliage. If confirmed, follow local advice for prompt disposal of infected plants."
+    },
+    "ne": {
+      "cause": "फाइटोफ्थोरा इन्फेस्टान्स नामको ढुसीजस्तो सूक्ष्मजीव चिसो र ओसिलो मौसममा छिटो फैलिन्छ।",
+      "symptoms": "भिजेजस्ता अनियमित दाग छिटै बढेर खैरा हुन्छन्। ओस हुँदा दागको किनारमुनि सेतो तह देखिन सक्छ।",
+      "prevention": "स्वस्थ रोपण सामग्री लगाउनुहोस्। आफैँ उम्रेका आलु र फ्याँकिएका आलुका थुप्रा हटाउनुहोस्।",
+      "management": "आजै कृषि प्राविधिकलाई सम्पर्क गर्नुहोस्। भिजेका पात नसार्नुहोस्। पुष्टि भए स्थानीय निर्देशनअनुसार सङ्क्रमित बोट छिटै सुरक्षित रूपमा हटाउनुहोस्।"
+    }
+  },
+  "PV32": {
+    "sources": [
+      {
+        "title": "Tomato-Potato Late Blight in the Home Garden",
+        "url": "https://extension.psu.edu/tomato-potato-late-blight-in-the-home-garden",
+        "publisher": "extension.psu.edu"
+      },
+      {
+        "title": "Late blight of tomato and potato",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/late-blight",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Phytophthora infestans, a water mould, spreads rapidly in cool, wet weather.",
+      "symptoms": "Rapidly enlarging, irregular wet-looking patches turn brown. White growth may appear beneath their edges in humidity.",
+      "prevention": "Use healthy planting material and remove volunteer potato plants and discarded tuber piles.",
+      "management": "Contact a crop specialist today. Avoid moving wet foliage. If confirmed, follow local advice for prompt disposal of infected plants."
+    },
+    "ne": {
+      "cause": "फाइटोफ्थोरा इन्फेस्टान्स नामको ढुसीजस्तो सूक्ष्मजीव चिसो र ओसिलो मौसममा छिटो फैलिन्छ।",
+      "symptoms": "भिजेजस्ता अनियमित दाग छिटै बढेर खैरा हुन्छन्। ओस हुँदा दागको किनारमुनि सेतो तह देखिन सक्छ।",
+      "prevention": "स्वस्थ रोपण सामग्री लगाउनुहोस्। आफैँ उम्रेका आलु र फ्याँकिएका आलुका थुप्रा हटाउनुहोस्।",
+      "management": "आजै कृषि प्राविधिकलाई सम्पर्क गर्नुहोस्। भिजेका पात नसार्नुहोस्। पुष्टि भए स्थानीय निर्देशनअनुसार सङ्क्रमित बोट छिटै सुरक्षित रूपमा हटाउनुहोस्।"
+    }
+  },
+  "PV26": {
+    "sources": [
+      {
+        "title": "Squash (Cucurbita spp.)-Powdery Mildew",
+        "url": "https://pnwhandbooks.org/plantdisease/host-disease/squash-cucurbita-spp-powdery-mildew",
+        "publisher": "pnwhandbooks.org"
+      },
+      {
+        "title": "Powdery mildew of cucurbits",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-and-insect-management/powdery-mildew-of-cucurbits",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Airborne powdery mildew fungi thrive in crowded, shaded foliage.",
+      "symptoms": "White powdery patches spread over leaves, which may yellow and dry.",
+      "prevention": "Choose resistant squash and allow space between vines.",
+      "management": "Improve airflow and check both leaf surfaces weekly. If patches spread, ask about locally approved protection for healthy leaves."
+    },
+    "ne": {
+      "cause": "हावाबाट सर्ने धुले ढुसी बाक्लो र छायायुक्त पातमा बढ्छ।",
+      "symptoms": "पातमा सेतो धुलोजस्तो तह फैलिन्छ। पात पहेँलो भएर सुक्न सक्छ।",
+      "prevention": "रोग सहने फर्सीको जात छान्नुहोस् र लहरा फैलिने ठाउँ राख्नुहोस्।",
+      "management": "हावा चल्ने बनाउनुहोस् र हरेक साता पातका दुवै भाग हेर्नुहोस्। दाग बढे स्वस्थ पात जोगाउने स्थानीय रूपमा स्वीकृत उपाय सोध्नुहोस्।"
+    }
+  },
+  "PV28": {
+    "sources": [
+      {
+        "title": "Leaf scorch of strawberry",
+        "url": "https://content.ces.ncsu.edu/leaf-scorch-of-strawberry",
+        "publisher": "content.ces.ncsu.edu"
+      }
+    ],
+    "en": {
+      "cause": "The leaf scorch fungus persists on infected strawberry leaves and debris.",
+      "symptoms": "Small irregular purple marks merge and the leaf looks scorched. Centres often stay dark.",
+      "prevention": "Use clean transplants and avoid prolonged leaf wetness.",
+      "management": "Remove old diseased leaves and monitor new growth. Mild symptoms in annual crops may not require treatment."
+    },
+    "ne": {
+      "cause": "स्ट्रबेरीका रोगी पात र अवशेषमा पात डढाउने ढुसी बाँच्छ।",
+      "symptoms": "अनियमित बैजनी थोप्ला मिसिएर पात डढेजस्तो हुन्छ। दागको बीच प्रायः गाढा रहन्छ।",
+      "prevention": "स्वस्थ बेर्ना लगाउनुहोस् र पात धेरै बेर भिज्न नदिनुहोस्।",
+      "management": "पुराना रोगी पात हटाएर पालुवा जाँच्नुहोस्। एकवर्षे खेतीमा हल्का लक्षण भए छुट्टै उपचार नचाहिन सक्छ।"
+    }
+  },
+  "PV33": {
+    "sources": [
+      {
+        "title": "Tomato Leaf Mold",
+        "url": "https://ipm.cahnr.uconn.edu/tomato-leaf-mold/",
+        "publisher": "ipm.cahnr.uconn.edu"
+      },
+      {
+        "title": "Tomato leaf mold",
+        "url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "The leaf mould fungus spreads in high humidity, especially under cover.",
+      "symptoms": "Pale yellow patches above older leaves correspond to olive-brown fuzzy growth underneath.",
+      "prevention": "Space plants, ventilate tunnels and use drip irrigation.",
+      "management": "Remove affected leaves while dry. Clean supports and tools before reuse."
+    },
+    "ne": {
+      "cause": "विशेषगरी टनेलमा धेरै आर्द्रता हुँदा पातको ढुसी बढ्छ।",
+      "symptoms": "पुराना पातमाथि फिक्का पहेँला धब्बा र त्यही ठाउँको मुनि हरियो–खैरो भुवादार तह देखिन्छ।",
+      "prevention": "बोटबीच दूरी राख्नुहोस्, टनेलमा हावा खेलाउनुहोस् र थोपा सिँचाइ गर्नुहोस्।",
+      "management": "सुक्खा बेला सङ्क्रमित पात हटाउनुहोस्। टेका र औजार फेरि प्रयोग गर्नुअघि सफा गर्नुहोस्।"
+    }
+  },
+  "PV34": {
+    "sources": [
+      {
+        "title": "Septoria leaf spot of tomato",
+        "url": "https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes",
+        "publisher": "extension.umd.edu"
+      }
+    ],
+    "en": {
+      "cause": "Septoria fungus spreads from infected debris in splashing water.",
+      "symptoms": "Many small round spots with dark rims, pale centres and tiny black dots start on lower leaves.",
+      "prevention": "Stake plants, mulch soil and water at the base.",
+      "management": "Remove affected lower leaves early, clean tools and clear debris after harvest."
+    },
+    "ne": {
+      "cause": "बालीका रोगी अवशेषबाट पानीका छिटासँग सेप्टोरिया ढुसी फैलिन्छ।",
+      "symptoms": "तल्ला पातमा गाढा किनारा, फिक्का बीच र साना काला बिन्दु भएका धेरै गोलाकार दाग देखिन्छन्।",
+      "prevention": "टेका दिनुहोस्, माटोमा छापो राख्नुहोस् र जरामा पानी दिनुहोस्।",
+      "management": "सुरुमै प्रभावित तल्ला पात हटाउनुहोस्। औजार सफा गर्नुहोस् र बाली उठाएपछि अवशेष हटाउनुहोस्।"
+    }
+  },
+  "PV35": {
+    "sources": [
+      {
+        "title": "Tomato - Spider Mites",
+        "url": "https://ipm.cahnr.uconn.edu/tomato-spider-mites/",
+        "publisher": "ipm.cahnr.uconn.edu"
+      },
+      {
+        "title": "Twospotted spider mites",
+        "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-insects/spider-mites",
+        "publisher": "extension.umn.edu"
+      }
+    ],
+    "en": {
+      "cause": "Two-spotted spider mites feed on leaf cells. Hot, dry conditions favour outbreaks.",
+      "symptoms": "Fine pale speckles, bronzing and delicate webs under leaves. Check with a hand lens.",
+      "prevention": "Avoid drought stress and conserve predatory mites.",
+      "management": "If mites are present, dislodge them with water directed under the leaves. Recheck for live mites."
+    },
+    "ne": {
+      "cause": "दुईथोप्ले सुलसुलेले पातका कोषबाट रस चुस्छ। गर्मी र सुख्खामा यसको प्रकोप बढ्छ।",
+      "symptoms": "फिक्का साना थोप्ला, काँसे रङ र पातमुनि मसिनो जालो देखिन्छ। लेन्सले हेर्नुहोस्।",
+      "prevention": "बोटलाई पानीको कमी हुन नदिनुहोस् र सुलसुले खाने मित्रजीव जोगाउनुहोस्।",
+      "management": "सुलसुले भेटिए पातमुनि पानीको धारा दिएर झार्नुहोस्। केही दिनपछि जीवित सुलसुले फेरि जाँच्नुहोस्।"
+    }
+  },
+  "PV36": {
+    "sources": [
+      {
+        "title": "Target spot of tomato",
+        "url": "https://ask.ifas.ufl.edu/publication/pp351",
+        "publisher": "ask.ifas.ufl.edu"
+      },
+      {
+        "url": "https://apps.lucidcentral.org/pppw_v13/pdf/web_mini/tomato_target_spot_163.pdf#page=1",
+        "title": "Target spot of tomato",
+        "publisher": "apps.lucidcentral.org"
+      }
+    ],
+    "en": {
+      "cause": "Corynespora fungus spreads when dense tomato foliage stays wet.",
+      "symptoms": "Brown spots with faint rings can merge inside the canopy. Fruit may show sunken pits.",
+      "prevention": "Check seedlings and separate new plantings from old affected crops.",
+      "management": "Improve airflow, manage weeds and clear old infected leaves. Have similar-looking blights ruled out."
+    },
+    "ne": {
+      "cause": "गोलभेँडाका बाक्ला पात लामो समय भिज्दा कोरिनेस्पोरा ढुसी फैलिन्छ।",
+      "symptoms": "भित्री पातमा मसिना घेरा भएका खैरा दाग जोडिन सक्छन्। फलमा धसिएका खाल्डा देखिन सक्छन्।",
+      "prevention": "बेर्ना जाँच्नुहोस् र नयाँ बाली पुरानो रोगी बालीबाट टाढा राख्नुहोस्।",
+      "management": "हावा चल्ने बनाउनुहोस्, झार नियन्त्रण गर्नुहोस् र पुराना रोगी पात हटाउनुहोस्। यस्तै देखिने डढुवा पनि जँचाउनुहोस्।"
+    }
+  },
+  "PV37": {
+    "sources": [
+      {
+        "title": "Tomato mosaic",
+        "url": "https://pnwhandbooks.org/node/3613/print",
+        "publisher": "pnwhandbooks.org"
+      },
+      {
+        "url": "https://ipm.ucanr.edu/agriculture/tomato/tobacco-mosaic/",
+        "title": "Tomato mosaic",
+        "publisher": "ipm.ucanr.edu"
+      }
+    ],
+    "en": {
+      "cause": "Tomato mosaic virus can spread through contaminated seed, hands and tools.",
+      "symptoms": "Irregular light and dark green leaf patches, narrow distorted leaves and stunting.",
+      "prevention": "Choose tested seed and resistant varieties. Wash hands and disinfect tools between plants.",
+      "management": "There is no curative spray. Avoid handling suspect plants and remove confirmed infected plants with local guidance."
+    },
+    "ne": {
+      "cause": "गोलभेँडाको मोजाइक भाइरस दूषित बीउ, हात र औजारबाट सर्न सक्छ।",
+      "symptoms": "पातमा फिक्का र गाढा हरिया धब्बा, साँघुरा बाङ्गा पात र बोटको कमजोर वृद्धि देखिन्छ।",
+      "prevention": "परीक्षण गरिएको बीउ र प्रतिरोधी जात छान्नुहोस्। बोट फेर्दा हात धुनुहोस् र औजार कीटाणुरहित बनाउनुहोस्।",
+      "management": "छर्केर भाइरस निको हुँदैन। शङ्कास्पद बोट नचलाउनुहोस् र पुष्टि भएका बोट प्राविधिकको सल्लाहमा हटाउनुहोस्।"
+    }
+  },
+  "PV38": {
+    "sources": [
+      {
+        "title": "Tomato yellow leaf curl virus",
+        "url": "https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus",
+        "publisher": "content.ces.ncsu.edu"
+      }
+    ],
+    "en": {
+      "cause": "Whiteflies transmit tomato yellow leaf curl virus.",
+      "symptoms": "Young leaves curl upward, edges yellow, and plants may stay small and drop flowers.",
+      "prevention": "Use resistant varieties, clean seedlings and insect screens in nurseries.",
+      "management": "Rule out heat and water stress. There is no cure for infected plants. Manage whiteflies and remove confirmed infections with expert advice."
+    },
+    "ne": {
+      "cause": "सेतो झिँगाले गोलभेँडाको पात पहेँलो भई बटारिने भाइरस सार्छ।",
+      "symptoms": "कलिला पात माथितिर बटारिन्छन्, किनारा पहेँला हुन्छन् र बोट होचो भई फूल झर्न सक्छ।",
+      "prevention": "प्रतिरोधी जात र स्वस्थ बेर्ना प्रयोग गर्नुहोस्। नर्सरीमा कीरा छेक्ने जाली राख्नुहोस्।",
+      "management": "गर्मी वा पानीको कमी पनि जाँच्नुहोस्। भाइरस लागेको बोट निको पार्ने औषधि छैन। सेतो झिँगा व्यवस्थापन गर्नुहोस् र पुष्टि भएका बोट सल्लाह लिएर हटाउनुहोस्।"
+    }
+  },
+  "RI1": {
+    "sources": [
+      {
+        "title": "Bacterial blight of rice",
+        "url": "https://keyserver.lucidcentral.org/key-server/data/0e090d01-0209-460e-810c-0d060708030c/media/Html/Bacterial_blight.htm",
+        "publisher": "keyserver.lucidcentral.org"
+      }
+    ],
+    "en": {
+      "cause": "Xanthomonas bacteria spread in wind-driven rain and through wounds in rice leaves.",
+      "symptoms": "Wet-looking streaks near tips or edges turn yellow and extend down the blade. Young seedlings may wilt.",
+      "prevention": "Use resistant varieties and balanced fertiliser. Avoid excess nitrogen.",
+      "management": "Check field drainage and ask an extension worker to confirm the disease. Manage weed hosts and leftover rice stubble."
+    },
+    "ne": {
+      "cause": "वर्षा र हावाले जान्थोमोनास जीवाणु फैलाउँछन्। पातका घाउबाट जीवाणु पस्न सक्छन्।",
+      "symptoms": "टुप्पो वा किनारका भिजेजस्ता धर्सा पहेँला हुँदै तल फैलिन्छन्। कलिला बेर्ना ओइलाउन सक्छन्।",
+      "prevention": "रोग सहने जात र सन्तुलित मल प्रयोग गर्नुहोस्। नाइट्रोजन बढी नदिनुहोस्।",
+      "management": "पानीको निकास जाँच्नुहोस् र कृषि प्राविधिकबाट पुष्टि गराउनुहोस्। रोग आश्रय दिने झार र धानका ठुटा व्यवस्थापन गर्नुहोस्।"
+    }
+  },
+  "RI2": {
+    "sources": [
+      {
+        "title": "Rice",
+        "url": "https://plantdiseasehandbook.tamu.edu/food-crops/cereal-crops/rice/",
+        "publisher": "plantdiseasehandbook.tamu.edu"
+      },
+      {
+        "title": "Brown spot of rice",
+        "url": "https://www.agritech.tnau.ac.in/expert_system/paddy/cpdisbrownspot.html",
+        "publisher": "www.agritech.tnau.ac.in"
+      }
+    ],
+    "en": {
+      "cause": "A fungus carried on seed and crop residue causes brown spot. Nutrient and water stress can worsen it.",
+      "symptoms": "Small brown spots enlarge into sesame-shaped marks, sometimes with pale centres. Grains may darken.",
+      "prevention": "Use clean seed and maintain balanced nutrition and water supply.",
+      "management": "Check irrigation and have the soil assessed. Correct confirmed deficiencies with local guidance."
+    },
+    "ne": {
+      "cause": "बीउ र अवशेषमा रहने ढुसीले खैरो थोप्ले रोग गराउँछ। पानी र पोषणको कमीले रोग बढ्न सक्छ।",
+      "symptoms": "साना खैरा बिन्दु बढेर तिलजस्ता दाग बन्छन्। बीच फिक्का हुन र दाना कालो हुन सक्छ।",
+      "prevention": "स्वस्थ बीउ प्रयोग गर्नुहोस्। मल र पानी सन्तुलित राख्नुहोस्।",
+      "management": "सिँचाइ जाँच्नुहोस् र माटो परीक्षण गराउनुहोस्। पुष्टि भएको पोषक तत्त्वको कमी प्राविधिकको सल्लाहअनुसार सुधार्नुहोस्।"
+    }
+  },
+  "RI3": {
+    "sources": [
+      {
+        "title": "Leaf Smut of Rice",
+        "url": "https://www.lsuagcenter.com/NR/rdonlyres/41C7A6F2-E14A-4713-BFE1-724F8BE27509/75781/pub3115LeafSmutLOWRES.pdf#page=1",
+        "publisher": "www.lsuagcenter.com"
+      },
+      {
+        "title": "Leaf smut of rice",
+        "url": "https://www.lsuagcenter.com/~/media/system/2/4/f/4/24f45ba528119f20218233f1be1b608f/pub3115leafsmutlowres.pdf#page=1",
+        "publisher": "www.lsuagcenter.com"
+      }
+    ],
+    "en": {
+      "cause": "Entyloma oryzae spreads by airborne spores and survives in diseased rice debris.",
+      "symptoms": "Small raised angular black spots appear on both leaf surfaces, usually late in the season.",
+      "prevention": "Avoid excessive nitrogen and monitor leaves late in the season.",
+      "management": "Typical late infections usually need no specific treatment. If damage is extensive or early, ask for confirmation before spraying."
+    },
+    "ne": {
+      "cause": "रोगी अवशेषमा रहने एन्टिलोमा ओराइजी ढुसीका बीजाणु हावाबाट फैलिन्छन्।",
+      "symptoms": "प्रायः बालीको पछिल्लो चरणमा पातका दुवैतिर उठेका कोणीय काला दाग देखिन्छन्।",
+      "prevention": "नाइट्रोजन बढी नदिनुहोस् र बालीको पछिल्लो चरणमा पात जाँच्नुहोस्।",
+      "management": "ढिलो देखिने सामान्य सङ्क्रमणमा प्रायः छुट्टै उपचार चाहिँदैन। छिटै देखिए वा बढी क्षति भए छर्कनुअघि पुष्टि गराउनुहोस्।"
+    }
+  }
+}

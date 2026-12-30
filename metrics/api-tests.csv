@@ -1,0 +1,117 @@
+﻿dataset,sample,expected,response,score,http,seconds
+pv,raw/color/Apple___Apple_scab/0261a6e4-21f8-481a-8827-b674e6955644___FREC_Scab 3055.JPG,PV1,PV1,0.9989,200,0.0554
+pv,raw/color/Cherry_(including_sour)___Powdery_mildew/2c972b35-2f4c-4658-ac84-3bb1af7a746d___FREC_Pwd.M 4660.JPG,PV7,PV7,0.9938,200,0.0263
+pv,raw/color/Corn_(maize)___healthy/74b73acb-62f4-435b-bc40-295d4fc117ad___R.S_HL 8292 copy 2.jpg,PV10,PV10,1.0,200,0.0276
+pv,raw/color/Orange___Haunglongbing_(Citrus_greening)/1a84a92c-8daa-4d9c-ba50-851904d67e20___CREC_HLB 4713.JPG,PV16,PV16,1.0,200,0.0297
+pv,raw/color/Peach___Bacterial_spot/29453e4e-7d77-4b38-b3b5-39600964bfb3___Rutg._Bact.S 2296.JPG,PV17,PV17,1.0,200,0.0314
+pv,"raw/color/Pepper,_bell___healthy/fef2be54-15b6-43ad-9d5e-7c30aebc0805___JR_HL 8892.JPG",PV20,PV20,0.9999,200,0.0246
+pv,raw/color/Soybean___healthy/6f5905c4-c68f-460e-9691-27b1f03dc0d0___RS_HL 4377.JPG,PV25,PV25,0.9978,200,0.0423
+pv,raw/color/Strawberry___Leaf_scorch/2272d3ae-de6d-4fcd-af45-098cb2cd0fdf___RS_L.Scorch 1086.JPG,PV28,PV28,1.0,200,0.0225
+pv,raw/color/Tomato___Late_blight/28130e0a-20fa-47bb-a995-74933946ff2f___GHLB_PS Leaf 24.4 Day 13.jpg,PV32,PV32,0.9988,200,0.0282
+pv,raw/color/Tomato___Spider_mites Two-spotted_spider_mite/7a47822b-4724-4ecc-94ef-61d05836bef7___Com.G_SpM_FL 8620.JPG,PV35,PV35,0.8415,200,0.0236
+pv,raw/color/Tomato___Tomato_Yellow_Leaf_Curl_Virus/76705bf6-0351-425b-9446-180be40dac89___YLCV_GCREC 2426.JPG,PV38,PV38,1.0,200,0.0309
+pv,raw/color/Tomato___healthy/feda8fd2-1d18-443e-a7d9-15bd6bf8ce66___RS_HL 0332.JPG,PV31,PV31,0.9781,200,0.0275
+ip,classification/test/0/00000.jpg,IP1,NONE,0.4051,200,0.0289
+ip,classification/test/101/73401.jpg,IP102,IP102,0.9658,200,0.0258
+ip,classification/test/18/12467.jpg,IP19,NONE,0.4978,200,0.0269
+ip,classification/test/24/19039.jpg,IP25,NONE,0.2184,200,0.0283
+ip,classification/test/31/24825.jpg,IP32,invalid,,422,0.0193
+ip,classification/test/45/31148.jpg,IP46,IP2,0.5454,200,0.0227
+ip,classification/test/51/37470.jpg,IP52,NONE,0.2245,200,0.0236
+ip,classification/test/66/43954.jpg,IP67,NONE,0.4907,200,0.0255
+ip,classification/test/68/50769.jpg,IP69,IP69,0.8169,200,0.0296
+ip,classification/test/70/56775.jpg,IP71,NONE,0.2197,200,0.0484
+ip,classification/test/86/62747.jpg,IP87,NONE,0.3998,200,0.0302
+ip,classification/test/99/69022.jpg,IP100,IP100,0.7736,200,0.0264
+rice,Bacterial leaf blight/DSC_0372.JPG,RI1,RI1,0.9968,200,0.0795
+rice,Bacterial leaf blight/DSC_0382.JPG,RI1,RI1,0.9996,200,0.0799
+rice,Bacterial leaf blight/DSC_0395.JPG,RI1,RI1,0.9992,200,0.0703
+rice,Bacterial leaf blight/DSC_0700.jpg,RI1,RI1,0.8522,200,0.0658
+rice,Brown spot/DSC_0101.jpg,RI2,RI2,0.7639,200,0.0292
+rice,Brown spot/DSC_0108.jpg,RI2,RI3,0.626,200,0.0271
+rice,Brown spot/DSC_0121.jpg,RI2,NONE,0.5316,200,0.0452
+rice,Brown spot/DSC_0304.JPG,RI2,RI2,0.9948,200,0.0757
+rice,Leaf smut/DSC_0310.JPG,RI3,RI3,0.9824,200,0.0745
+rice,Leaf smut/DSC_0322.jpg,RI3,RI3,0.9995,200,0.0704
+rice,Leaf smut/DSC_0336.jpg,RI3,RI3,0.9901,200,0.0659
+rice,Leaf smut/DSC_0515.jpg,RI3,NONE,0.4191,200,0.0335
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/3023.jpg,PV21,NONE,0.3647,200,0.0446
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/backus-056-potato-blight.jpg,PV21,invalid,,422,0.1102
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-X91XJE.jpg,PV21,PV21,0.9897,200,0.0495
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg,PV21,invalid,,422,0.0412
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/earlyblightpotato.jpg,PV21,PV30,0.7311,200,0.0242
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg,PV21,NONE,0.3988,200,0.0435
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-a1w1em.jpg,PV21,PV21,0.9601,200,0.0338
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/potatobd001.jpg,PV21,NONE,0.3414,200,0.0318
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,PV23,PV21,0.9955,200,0.0314
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/20090710-lateblight.jpg,PV23,PV32,0.9243,200,0.035
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/2540_600.jpg,PV23,PV32,0.5632,200,0.0312
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,PV23,PV32,0.8024,200,0.0281
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/B2750109-Late_blight_on_a_potato_plant-SPL.jpg,PV23,NONE,0.3904,200,0.0398
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/LateBlight04.jpg,PV23,NONE,0.4377,200,0.0327
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,PV23,PV1,0.7439,200,0.0313
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/potato-late-blight.jpg,PV23,PV4,0.5733,200,0.0275
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/039b47d574bc4bb8a14259a1cd96a741.jpg,PV30,NONE,0.1821,200,0.0296
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/100983448.jpg,PV30,invalid,,422,0.0263
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,PV30,NONE,0.4635,200,0.0422
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,PV30,PV32,0.518,200,0.0327
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/bugs-and-blight-061.jpg,PV30,PV27,0.5997,200,0.1232
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/dscn3175.jpg,PV30,PV30,0.5268,200,0.0977
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/early_blight1-150x150.jpg,PV30,invalid,,422,0.0191
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/earlyblight21_.jpg,PV30,NONE,0.4292,200,0.0895
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/tomato_early-blight_01_zoom.jpg,PV30,NONE,0.3026,200,0.0299
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/110822-206-Tomato-blight.jpg,PV32,PV32,0.9727,200,0.0361
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/18c.jpg,PV32,PV32,0.7622,200,0.0262
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg,PV32,NONE,0.3097,200,0.025
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/70.jpg,PV32,NONE,0.1447,200,0.0304
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg,PV32,NONE,0.4211,200,0.0292
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/IMG_5808.jpg,PV32,NONE,0.2889,200,0.2127
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/LateBlt09_06.jpg,PV32,NONE,0.3283,200,0.0248
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/dsc_8148cs.jpg,PV32,PV32,0.58,200,0.0645
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/image.jpg,PV32,NONE,0.2134,200,0.0286
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/late_blight_tomato_leaf_spore1x1200.jpg,PV32,PV32,0.956,200,0.051
+wild,wild-PV21-0.jpg,PV21,NONE,0.0671,200,0.0309
+wild,wild-PV21-1.jpg,PV21,NONE,0.4348,200,0.0352
+wild,wild-PV21-2.jpg,PV21,NONE,0.2464,200,0.0248
+wild,wild-PV21-3.jpg,PV21,PV21,0.9031,200,0.0365
+wild,wild-PV21-4.jpg,PV21,NONE,0.3739,200,0.0286
+wild,wild-PV21-5.jpg,PV21,NONE,0.1814,200,0.0403
+wild,wild-PV21-6.jpg,PV21,NONE,0.2979,200,0.031
+wild,wild-PV21-7.jpg,PV21,NONE,0.3154,200,0.0441
+wild,wild-PV21-8.jpg,PV21,NONE,0.4385,200,0.043
+wild,wild-PV21-9.jpg,PV21,NONE,0.2266,200,0.036
+wild,wild-PV23-0.jpg,PV23,NONE,0.3993,200,0.0304
+wild,wild-PV23-1.jpg,PV23,invalid,,422,0.0282
+wild,wild-PV23-2.jpg,PV23,invalid,,422,0.0195
+wild,wild-PV23-3.jpg,PV23,NONE,0.4562,200,0.028
+wild,wild-PV23-4.jpg,PV23,NONE,0.1358,200,0.0466
+wild,wild-PV23-5.jpg,PV23,NONE,0.4587,200,0.033
+wild,wild-PV23-6.jpg,PV23,NONE,0.1547,200,0.0247
+wild,wild-PV23-7.jpg,PV23,NONE,0.3985,200,0.0352
+wild,wild-PV23-8.jpg,PV23,NONE,0.1104,200,0.0466
+wild,wild-PV23-9.jpg,PV23,NONE,0.4972,200,0.0385
+wild,wild-PV30-0.jpg,PV30,NONE,0.1121,200,0.028
+wild,wild-PV30-1.jpg,PV30,PV30,0.6854,200,0.0366
+wild,wild-PV30-2.jpg,PV30,NONE,0.1023,200,0.039
+wild,wild-PV30-3.jpg,PV30,IP89,0.503,200,0.0253
+wild,wild-PV30-4.jpg,PV30,NONE,0.1179,200,0.0262
+wild,wild-PV30-5.jpg,PV30,IP27,0.7553,200,0.0331
+wild,wild-PV30-6.jpg,PV30,NONE,0.2469,200,0.028
+wild,wild-PV30-7.jpg,PV30,PV32,0.8196,200,0.0232
+wild,wild-PV30-8.jpg,PV30,invalid,,422,0.0289
+wild,wild-PV30-9.jpg,PV30,NONE,0.2762,200,0.0333
+wild,wild-PV32-0.jpg,PV32,NONE,0.2122,200,0.0536
+wild,wild-PV32-1.jpg,PV32,NONE,0.3772,200,0.0297
+wild,wild-PV32-2.jpg,PV32,NONE,0.2168,200,0.0503
+wild,wild-PV32-3.jpg,PV32,NONE,0.138,200,0.0384
+wild,wild-PV32-4.jpg,PV32,NONE,0.4087,200,0.0612
+wild,wild-PV32-5.jpg,PV32,NONE,0.1703,200,0.0249
+wild,wild-PV32-6.jpg,PV32,IP55,0.5397,200,0.0309
+wild,wild-PV32-7.jpg,PV32,NONE,0.1008,200,0.0289
+wild,wild-PV32-8.jpg,PV32,NONE,0.151,200,0.031
+wild,wild-PV32-9.jpg,PV32,NONE,0.1403,200,0.0276
+seg,seg-PV21-0.jpg,PV21,invalid,,422,0.1887
+seg,seg-PV23-0.jpg,PV23,PV23,0.6299,200,0.0314
+seg,seg-PV30-0.jpg,PV30,NONE,0.4035,200,0.027
+seg,seg-PV32-0.jpg,PV32,NONE,0.1052,200,0.0598
+negative,dog.jpg,invalid,invalid,,422,0.0626

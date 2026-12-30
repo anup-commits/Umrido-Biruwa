@@ -1,0 +1,178 @@
+﻿dataset,photo,expected,old,auto,selected
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/3023.jpg,PV21,uncertain,uncertain,PV23
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/backus-056-potato-blight.jpg,PV21,invalid,uncertain,PV23
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-X91XJE.jpg,PV21,PV21,PV21,PV21
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg,PV21,invalid,uncertain,PV21
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/earlyblightpotato.jpg,PV21,PV30,PV30,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg,PV21,uncertain,uncertain,PV21
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-a1w1em.jpg,PV21,PV21,PV21,PV21
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/potatobd001.jpg,PV21,uncertain,uncertain,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,PV23,PV21,PV21,PV21
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/20090710-lateblight.jpg,PV23,PV32,PV32,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/2540_600.jpg,PV23,PV32,uncertain,PV23
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,PV23,PV32,PV32,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/B2750109-Late_blight_on_a_potato_plant-SPL.jpg,PV23,uncertain,uncertain,PV21
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/LateBlight04.jpg,PV23,uncertain,uncertain,PV23
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,PV23,PV1,uncertain,PV23
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/potato-late-blight.jpg,PV23,PV4,PV4,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/039b47d574bc4bb8a14259a1cd96a741.jpg,PV30,uncertain,uncertain,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/100983448.jpg,PV30,invalid,PV30,PV30
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,PV30,uncertain,uncertain,PV30
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,PV30,uncertain,uncertain,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/bugs-and-blight-061.jpg,PV30,PV27,uncertain,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/dscn3175.jpg,PV30,PV30,uncertain,PV30
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/early_blight1-150x150.jpg,PV30,invalid,PV30,PV30
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/earlyblight21_.jpg,PV30,uncertain,uncertain,PV32
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/tomato_early-blight_01_zoom.jpg,PV30,uncertain,uncertain,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/110822-206-Tomato-blight.jpg,PV32,PV32,PV32,PV32
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/18c.jpg,PV32,PV32,PV32,PV32
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg,PV32,uncertain,uncertain,PV32
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/70.jpg,PV32,uncertain,uncertain,PV29
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg,PV32,uncertain,uncertain,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/IMG_5808.jpg,PV32,uncertain,uncertain,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/LateBlt09_06.jpg,PV32,uncertain,uncertain,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/dsc_8148cs.jpg,PV32,PV32,PV32,PV32
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/image.jpg,PV32,uncertain,uncertain,uncertain
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/late_blight_tomato_leaf_spore1x1200.jpg,PV32,PV32,PV32,PV32
+wild,wild-PV21-0.jpg,PV21,uncertain,uncertain,PV21
+wild,wild-PV21-1.jpg,PV21,uncertain,uncertain,uncertain
+wild,wild-PV21-2.jpg,PV21,uncertain,uncertain,uncertain
+wild,wild-PV21-3.jpg,PV21,PV21,PV21,PV21
+wild,wild-PV21-4.jpg,PV21,uncertain,uncertain,uncertain
+wild,wild-PV21-5.jpg,PV21,uncertain,uncertain,uncertain
+wild,wild-PV21-6.jpg,PV21,uncertain,uncertain,PV23
+wild,wild-PV21-7.jpg,PV21,uncertain,uncertain,PV21
+wild,wild-PV21-8.jpg,PV21,uncertain,uncertain,uncertain
+wild,wild-PV21-9.jpg,PV21,uncertain,uncertain,uncertain
+wild,wild-PV23-0.jpg,PV23,uncertain,uncertain,PV23
+wild,wild-PV23-1.jpg,PV23,invalid,PV23,PV23
+wild,wild-PV23-2.jpg,PV23,invalid,uncertain,uncertain
+wild,wild-PV23-3.jpg,PV23,uncertain,uncertain,uncertain
+wild,wild-PV23-4.jpg,PV23,uncertain,uncertain,uncertain
+wild,wild-PV23-5.jpg,PV23,uncertain,uncertain,uncertain
+wild,wild-PV23-6.jpg,PV23,uncertain,uncertain,uncertain
+wild,wild-PV23-7.jpg,PV23,uncertain,uncertain,PV23
+wild,wild-PV23-8.jpg,PV23,uncertain,uncertain,uncertain
+wild,wild-PV23-9.jpg,PV23,uncertain,PV32,PV23
+wild,wild-PV30-0.jpg,PV30,uncertain,uncertain,uncertain
+wild,wild-PV30-1.jpg,PV30,PV30,PV30,PV30
+wild,wild-PV30-2.jpg,PV30,uncertain,uncertain,uncertain
+wild,wild-PV30-3.jpg,PV30,IP89,uncertain,uncertain
+wild,wild-PV30-4.jpg,PV30,uncertain,uncertain,uncertain
+wild,wild-PV30-5.jpg,PV30,IP27,IP27,IP27
+wild,wild-PV30-6.jpg,PV30,uncertain,uncertain,uncertain
+wild,wild-PV30-7.jpg,PV30,PV32,PV32,PV32
+wild,wild-PV30-8.jpg,PV30,invalid,uncertain,uncertain
+wild,wild-PV30-9.jpg,PV30,uncertain,uncertain,PV33
+wild,wild-PV32-0.jpg,PV32,uncertain,uncertain,PV32
+wild,wild-PV32-1.jpg,PV32,uncertain,uncertain,PV33
+wild,wild-PV32-2.jpg,PV32,uncertain,uncertain,uncertain
+wild,wild-PV32-3.jpg,PV32,uncertain,uncertain,uncertain
+wild,wild-PV32-4.jpg,PV32,uncertain,PV32,PV32
+wild,wild-PV32-5.jpg,PV32,uncertain,uncertain,uncertain
+wild,wild-PV32-6.jpg,PV32,IP55,IP55,uncertain
+wild,wild-PV32-7.jpg,PV32,uncertain,uncertain,uncertain
+wild,wild-PV32-8.jpg,PV32,uncertain,uncertain,uncertain
+wild,wild-PV32-9.jpg,PV32,uncertain,uncertain,uncertain
+seg,seg-PV21-0.jpg,PV21,invalid,uncertain,uncertain
+seg,seg-PV23-0.jpg,PV23,PV23,uncertain,PV23
+seg,seg-PV30-0.jpg,PV30,uncertain,PV30,PV30
+seg,seg-PV32-0.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV21-1.jpg,PV21,uncertain,uncertain,PV23
+fresh,fresh-PV21-10.jpg,PV21,uncertain,uncertain,PV21
+fresh,fresh-PV21-11.jpg,PV21,PV23,uncertain,uncertain
+fresh,fresh-PV21-12.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-13.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-14.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-15.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-16.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-17.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-18.jpg,PV21,uncertain,uncertain,PV21
+fresh,fresh-PV21-19.jpg,PV21,invalid,invalid,invalid
+fresh,fresh-PV21-2.jpg,PV21,PV19,PV19,uncertain
+fresh,fresh-PV21-20.jpg,PV21,uncertain,uncertain,uncertain
+fresh,fresh-PV21-21.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-22.jpg,PV21,PV21,uncertain,PV21
+fresh,fresh-PV21-23.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-24.jpg,PV21,invalid,uncertain,PV21
+fresh,fresh-PV21-3.jpg,PV21,invalid,PV30,uncertain
+fresh,fresh-PV21-4.jpg,PV21,uncertain,uncertain,PV21
+fresh,fresh-PV21-5.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-6.jpg,PV21,PV21,PV21,PV21
+fresh,fresh-PV21-7.jpg,PV21,invalid,uncertain,PV23
+fresh,fresh-PV21-8.jpg,PV21,invalid,uncertain,uncertain
+fresh,fresh-PV21-9.jpg,PV21,uncertain,uncertain,uncertain
+fresh,fresh-PV23-0.jpg,PV23,PV21,PV21,PV21
+fresh,fresh-PV23-1.jpg,PV23,PV30,uncertain,uncertain
+fresh,fresh-PV23-10.jpg,PV23,PV23,PV23,PV23
+fresh,fresh-PV23-11.jpg,PV23,invalid,PV32,uncertain
+fresh,fresh-PV23-12.jpg,PV23,uncertain,uncertain,PV23
+fresh,fresh-PV23-13.jpg,PV23,PV33,PV33,uncertain
+fresh,fresh-PV23-14.jpg,PV23,uncertain,uncertain,uncertain
+fresh,fresh-PV23-15.jpg,PV23,uncertain,invalid,invalid
+fresh,fresh-PV23-16.jpg,PV23,PV23,PV23,PV23
+fresh,fresh-PV23-17.jpg,PV23,PV23,PV23,PV23
+fresh,fresh-PV23-18.jpg,PV23,uncertain,uncertain,PV23
+fresh,fresh-PV23-19.jpg,PV23,PV23,PV23,PV23
+fresh,fresh-PV23-2.jpg,PV23,PV32,PV32,uncertain
+fresh,fresh-PV23-20.jpg,PV23,uncertain,uncertain,PV23
+fresh,fresh-PV23-21.jpg,PV23,uncertain,uncertain,uncertain
+fresh,fresh-PV23-22.jpg,PV23,uncertain,uncertain,uncertain
+fresh,fresh-PV23-23.jpg,PV23,uncertain,uncertain,uncertain
+fresh,fresh-PV23-24.jpg,PV23,PV23,PV23,PV23
+fresh,fresh-PV23-3.jpg,PV23,PV30,uncertain,PV21
+fresh,fresh-PV23-4.jpg,PV23,uncertain,uncertain,uncertain
+fresh,fresh-PV23-5.jpg,PV23,invalid,PV30,PV21
+fresh,fresh-PV23-6.jpg,PV23,uncertain,uncertain,PV23
+fresh,fresh-PV23-7.jpg,PV23,PV23,PV23,PV23
+fresh,fresh-PV23-8.jpg,PV23,uncertain,uncertain,uncertain
+fresh,fresh-PV23-9.jpg,PV23,PV23,PV23,PV23
+fresh,fresh-PV30-0.jpg,PV30,uncertain,uncertain,PV34
+fresh,fresh-PV30-1.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-10.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-11.jpg,PV30,PV30,PV30,PV30
+fresh,fresh-PV30-12.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-13.jpg,PV30,uncertain,uncertain,PV32
+fresh,fresh-PV30-14.jpg,PV30,PV30,PV30,PV30
+fresh,fresh-PV30-15.jpg,PV30,PV32,PV32,PV32
+fresh,fresh-PV30-16.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-17.jpg,PV30,uncertain,uncertain,PV30
+fresh,fresh-PV30-18.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-19.jpg,PV30,PV30,PV30,PV30
+fresh,fresh-PV30-2.jpg,PV30,invalid,uncertain,uncertain
+fresh,fresh-PV30-20.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-21.jpg,PV30,PV32,uncertain,PV32
+fresh,fresh-PV30-22.jpg,PV30,PV30,PV30,PV30
+fresh,fresh-PV30-23.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-24.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-3.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-4.jpg,PV30,PV30,PV30,PV30
+fresh,fresh-PV30-5.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-6.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-7.jpg,PV30,PV23,PV23,uncertain
+fresh,fresh-PV30-8.jpg,PV30,uncertain,uncertain,uncertain
+fresh,fresh-PV30-9.jpg,PV30,invalid,PV30,PV30
+fresh,fresh-PV32-0.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-1.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-10.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-11.jpg,PV32,invalid,uncertain,uncertain
+fresh,fresh-PV32-12.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-13.jpg,PV32,IP27,uncertain,uncertain
+fresh,fresh-PV32-14.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-15.jpg,PV32,PV32,PV32,PV32
+fresh,fresh-PV32-16.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-17.jpg,PV32,IP55,uncertain,uncertain
+fresh,fresh-PV32-18.jpg,PV32,PV30,uncertain,PV30
+fresh,fresh-PV32-2.jpg,PV32,IP68,uncertain,uncertain
+fresh,fresh-PV32-20.jpg,PV32,PV32,PV32,PV32
+fresh,fresh-PV32-21.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-22.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-23.jpg,PV32,PV32,PV32,PV32
+fresh,fresh-PV32-24.jpg,PV32,PV32,PV32,PV32
+fresh,fresh-PV32-3.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-4.jpg,PV32,uncertain,uncertain,PV29
+fresh,fresh-PV32-5.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-6.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-7.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-8.jpg,PV32,uncertain,uncertain,uncertain
+fresh,fresh-PV32-9.jpg,PV32,PV23,PV23,uncertain

@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #163d2c;
+  --color-forest-deep: #102d20;
+  --color-primary: #24613e;
+  --color-primary-hover: #1c4e32;
+  --color-sage: #c9e6a0;
+  --color-sage-soft: #eaf4d8;
+  --color-cream: #f6f7ef;
+  --color-surface: #ffffff;
+  --color-border: #dce2d0;
+  --color-earth: #d4a373;
+  --color-earth-soft: #f7ece0;
+  --color-ink-muted: #4b5d53;
+
+  --color-status-healthy-bg: #e7f4e4;
+  --color-status-healthy-text: #1b5e2e;
+  --color-status-healthy-border: #b8dcba;
+
+  --color-status-warn-bg: #fef4e0;
+  --color-status-warn-text: #854d0e;
+  --color-status-warn-border: #f0d399;
+
+  --color-status-alert-bg: #fdeceb;
+  --color-status-alert-text: #991b1b;
+  --color-status-alert-border: #f3c1bd;
+
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-nepali: "Noto Sans Devanagari", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: var(--color-forest);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html[lang="ne"] {
+    font-family: var(--font-nepali);
+    line-height: 1.62;
+  }
+
+  body {
+    overflow-x: hidden;
+    min-height: 100dvh;
+  }
+
+  button,
+  a,
+  select,
+  input,
+  textarea {
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+  }
+}
+
+/* Safe area padding helpers for mobile bottom bar */
+.pb-safe-nav {
+  padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.main-bottom-pad {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 768px) {
+  .main-bottom-pad {
+    padding-bottom: 3rem;
+  }
+}
+
+/* Subtle scanning line used on analysis loader only */
+@keyframes scan-sweep {
+  0% {
+    transform: translateY(0%);
+    opacity: 0.9;
+  }
+  50% {
+    transform: translateY(calc(100% - 3px));
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0%);
+    opacity: 0.9;
+  }
+}
+
+.animate-scan-sweep {
+  animation: scan-sweep 2.4s ease-in-out infinite;
+}
+
+@keyframes soft-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: soft-fade-in 0.22s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scan-sweep,
+  .animate-fade-in {
+    animation: none;
+  }
+
+}
+
+/* Clean print styles for saving a Crop Health Report */
+@media print {
+  header,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  body,
+  main {
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-card {
+    border: 1px solid #d1d5db !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}

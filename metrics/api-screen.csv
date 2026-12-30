@@ -1,0 +1,278 @@
+﻿dataset,file,crop,expected,old,new_auto,new_selected_api,seconds
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/3023.jpg,potato,PV21,uncertain,uncertain,PV23,0.0929
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/backus-056-potato-blight.jpg,potato,PV21,invalid,uncertain,PV23,0.1264
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/early-blight-alternaria-alternata-leaf-spotting-on-potato-leaf-X91XJE.jpg,potato,PV21,PV21,PV21,PV21,0.0441
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/early-blight-or-target-spot-alternaria-solani-lesions-on-a-tomato-AXK6AY.jpg,potato,PV21,invalid,uncertain,PV21,0.0409
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/earlyblightpotato.jpg,potato,PV21,PV30,PV30,uncertain,0.0233
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/potato-blight-phytophthora-infestans-close-up-of-upper-surface-of-BMMRXC.jpg,potato,PV21,uncertain,uncertain,PV21,0.039
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/potato-early-blight-alternaria-alternata-lesion-on-a-potato-leaf-a1w1em.jpg,potato,PV21,PV21,PV21,PV21,0.0234
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf early blight/potatobd001.jpg,potato,PV21,uncertain,uncertain,uncertain,0.0197
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,potato,PV23,PV21,PV21,PV21,0.0234
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/20090710-lateblight.jpg,potato,PV23,PV32,PV32,uncertain,0.0215
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/2540_600.jpg,potato,PV23,PV32,uncertain,PV23,0.0288
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/5816740026_d42ef24413_Phytophthora-Infestans.jpg,potato,PV23,PV32,PV32,uncertain,0.0217
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/B2750109-Late_blight_on_a_potato_plant-SPL.jpg,potato,PV23,uncertain,uncertain,PV21,0.0266
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/LateBlight04.jpg,potato,PV23,uncertain,uncertain,PV23,0.0222
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/irish-blight-symptoms-on-potato-leaves-atmf8b.jpg,potato,PV23,PV1,uncertain,PV23,0.0409
+PlantDoc,PlantDoc-Dataset-master/test/Potato leaf late blight/potato-late-blight.jpg,potato,PV23,PV4,PV4,uncertain,0.0391
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/039b47d574bc4bb8a14259a1cd96a741.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0593
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/100983448.jpg,tomato,PV30,invalid,PV30,PV30,0.0335
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/1234080-Early-Blight.jpg,tomato,PV30,uncertain,uncertain,PV30,0.0449
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0251
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/bugs-and-blight-061.jpg,tomato,PV30,PV27,uncertain,uncertain,0.09
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/dscn3175.jpg,tomato,PV30,PV30,uncertain,PV30,0.0857
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/early_blight1-150x150.jpg,tomato,PV30,invalid,PV30,PV30,0.018
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/earlyblight21_.jpg,tomato,PV30,uncertain,uncertain,PV32,0.0683
+PlantDoc,PlantDoc-Dataset-master/test/Tomato Early blight leaf/tomato_early-blight_01_zoom.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.021
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/110822-206-Tomato-blight.jpg,tomato,PV32,PV32,PV32,PV32,0.0264
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/18c.jpg,tomato,PV32,PV32,PV32,PV32,0.0306
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/636368370164094909-late-blight-15-.jpg,tomato,PV32,uncertain,uncertain,PV32,0.0246
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/70.jpg,tomato,PV32,uncertain,uncertain,PV29,0.029
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0257
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/IMG_5808.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.1685
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/LateBlt09_06.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0199
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/dsc_8148cs.jpg,tomato,PV32,PV32,PV32,PV32,0.0437
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/image.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0213
+PlantDoc,PlantDoc-Dataset-master/test/Tomato leaf late blight/late_blight_tomato_leaf_spore1x1200.jpg,tomato,PV32,PV32,PV32,PV32,0.0333
+wild,wild-PV21-0.jpg,potato,PV21,uncertain,uncertain,PV21,0.0216
+wild,wild-PV21-1.jpg,potato,PV21,uncertain,uncertain,uncertain,0.0242
+wild,wild-PV21-2.jpg,potato,PV21,uncertain,uncertain,uncertain,0.0211
+wild,wild-PV21-3.jpg,potato,PV21,PV21,PV21,PV21,0.0215
+wild,wild-PV21-4.jpg,potato,PV21,uncertain,uncertain,uncertain,0.0212
+wild,wild-PV21-5.jpg,potato,PV21,uncertain,uncertain,uncertain,0.0254
+wild,wild-PV21-6.jpg,potato,PV21,uncertain,uncertain,PV23,0.023
+wild,wild-PV21-7.jpg,potato,PV21,uncertain,uncertain,PV21,0.0292
+wild,wild-PV21-8.jpg,potato,PV21,uncertain,uncertain,uncertain,0.0277
+wild,wild-PV21-9.jpg,potato,PV21,uncertain,uncertain,uncertain,0.0253
+wild,wild-PV23-0.jpg,potato,PV23,uncertain,uncertain,PV23,0.0221
+wild,wild-PV23-1.jpg,potato,PV23,invalid,PV23,PV23,0.0264
+wild,wild-PV23-2.jpg,potato,PV23,invalid,uncertain,uncertain,0.0196
+wild,wild-PV23-3.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0245
+wild,wild-PV23-4.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0438
+wild,wild-PV23-5.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0264
+wild,wild-PV23-6.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0174
+wild,wild-PV23-7.jpg,potato,PV23,uncertain,uncertain,PV23,0.0244
+wild,wild-PV23-8.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0268
+wild,wild-PV23-9.jpg,potato,PV23,uncertain,PV32,PV23,0.0384
+wild,wild-PV30-0.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0255
+wild,wild-PV30-1.jpg,tomato,PV30,PV30,PV30,PV30,0.0391
+wild,wild-PV30-2.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0517
+wild,wild-PV30-3.jpg,tomato,PV30,IP89,uncertain,uncertain,0.0254
+wild,wild-PV30-4.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0197
+wild,wild-PV30-5.jpg,tomato,PV30,IP27,IP27,IP27,0.0327
+wild,wild-PV30-6.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0238
+wild,wild-PV30-7.jpg,tomato,PV30,PV32,PV32,PV32,0.0239
+wild,wild-PV30-8.jpg,tomato,PV30,invalid,uncertain,uncertain,0.0261
+wild,wild-PV30-9.jpg,tomato,PV30,uncertain,uncertain,PV33,0.0248
+wild,wild-PV32-0.jpg,tomato,PV32,uncertain,uncertain,PV32,0.0462
+wild,wild-PV32-1.jpg,tomato,PV32,uncertain,uncertain,PV33,0.0197
+wild,wild-PV32-2.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0434
+wild,wild-PV32-3.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.031
+wild,wild-PV32-4.jpg,tomato,PV32,uncertain,PV32,PV32,0.0439
+wild,wild-PV32-5.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0202
+wild,wild-PV32-6.jpg,tomato,PV32,IP55,IP55,uncertain,0.0225
+wild,wild-PV32-7.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0224
+wild,wild-PV32-8.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0208
+wild,wild-PV32-9.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0266
+seg,seg-PV21-0.jpg,potato,PV21,invalid,uncertain,uncertain,0.1683
+seg,seg-PV23-0.jpg,potato,PV23,PV23,uncertain,PV23,0.0272
+seg,seg-PV30-0.jpg,tomato,PV30,uncertain,PV30,PV30,0.0328
+seg,seg-PV32-0.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0446
+fresh,fresh-PV21-1.jpg,potato,PV21,uncertain,uncertain,PV23,0.0205
+fresh,fresh-PV21-10.jpg,potato,PV21,uncertain,uncertain,PV21,0.0216
+fresh,fresh-PV21-11.jpg,potato,PV21,PV23,uncertain,uncertain,0.0204
+fresh,fresh-PV21-12.jpg,potato,PV21,PV21,PV21,PV21,0.0182
+fresh,fresh-PV21-13.jpg,potato,PV21,PV21,PV21,PV21,0.0179
+fresh,fresh-PV21-14.jpg,potato,PV21,PV21,PV21,PV21,0.0194
+fresh,fresh-PV21-15.jpg,potato,PV21,PV21,PV21,PV21,0.0196
+fresh,fresh-PV21-16.jpg,potato,PV21,PV21,PV21,PV21,0.018
+fresh,fresh-PV21-17.jpg,potato,PV21,PV21,PV21,PV21,0.0185
+fresh,fresh-PV21-18.jpg,potato,PV21,uncertain,uncertain,PV21,0.0197
+fresh,fresh-PV21-19.jpg,potato,PV21,invalid,invalid,invalid,0.0114
+fresh,fresh-PV21-2.jpg,potato,PV21,PV19,PV19,uncertain,0.0173
+fresh,fresh-PV21-20.jpg,potato,PV21,uncertain,uncertain,uncertain,0.0167
+fresh,fresh-PV21-21.jpg,potato,PV21,PV21,PV21,PV21,0.0179
+fresh,fresh-PV21-22.jpg,potato,PV21,PV21,uncertain,PV21,0.0202
+fresh,fresh-PV21-23.jpg,potato,PV21,PV21,PV21,PV21,0.0186
+fresh,fresh-PV21-24.jpg,potato,PV21,invalid,uncertain,PV21,0.0224
+fresh,fresh-PV21-3.jpg,potato,PV21,invalid,PV30,uncertain,0.0235
+fresh,fresh-PV21-4.jpg,potato,PV21,uncertain,uncertain,PV21,0.0203
+fresh,fresh-PV21-5.jpg,potato,PV21,PV21,PV21,PV21,0.0195
+fresh,fresh-PV21-6.jpg,potato,PV21,PV21,PV21,PV21,0.0216
+fresh,fresh-PV21-7.jpg,potato,PV21,invalid,uncertain,PV23,0.0206
+fresh,fresh-PV21-8.jpg,potato,PV21,invalid,uncertain,uncertain,0.022
+fresh,fresh-PV21-9.jpg,potato,PV21,uncertain,uncertain,uncertain,0.0268
+fresh,fresh-PV23-0.jpg,potato,PV23,PV21,PV21,PV21,0.033
+fresh,fresh-PV23-1.jpg,potato,PV23,PV30,uncertain,uncertain,0.0278
+fresh,fresh-PV23-10.jpg,potato,PV23,PV23,PV23,PV23,0.0239
+fresh,fresh-PV23-11.jpg,potato,PV23,invalid,PV32,uncertain,0.0226
+fresh,fresh-PV23-12.jpg,potato,PV23,uncertain,uncertain,PV23,0.0274
+fresh,fresh-PV23-13.jpg,potato,PV23,PV33,PV33,uncertain,0.0195
+fresh,fresh-PV23-14.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0264
+fresh,fresh-PV23-15.jpg,potato,PV23,uncertain,invalid,invalid,0.0157
+fresh,fresh-PV23-16.jpg,potato,PV23,PV23,PV23,PV23,0.0279
+fresh,fresh-PV23-17.jpg,potato,PV23,PV23,PV23,PV23,0.0298
+fresh,fresh-PV23-18.jpg,potato,PV23,uncertain,uncertain,PV23,0.0256
+fresh,fresh-PV23-19.jpg,potato,PV23,PV23,PV23,PV23,0.0224
+fresh,fresh-PV23-2.jpg,potato,PV23,PV32,PV32,uncertain,0.0254
+fresh,fresh-PV23-20.jpg,potato,PV23,uncertain,uncertain,PV23,0.0227
+fresh,fresh-PV23-21.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0265
+fresh,fresh-PV23-22.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0246
+fresh,fresh-PV23-23.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0237
+fresh,fresh-PV23-24.jpg,potato,PV23,PV23,PV23,PV23,0.0247
+fresh,fresh-PV23-3.jpg,potato,PV23,PV30,uncertain,PV21,0.0216
+fresh,fresh-PV23-4.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0215
+fresh,fresh-PV23-5.jpg,potato,PV23,invalid,PV30,PV21,0.0316
+fresh,fresh-PV23-6.jpg,potato,PV23,uncertain,uncertain,PV23,0.0227
+fresh,fresh-PV23-7.jpg,potato,PV23,PV23,PV23,PV23,0.0184
+fresh,fresh-PV23-8.jpg,potato,PV23,uncertain,uncertain,uncertain,0.0182
+fresh,fresh-PV23-9.jpg,potato,PV23,PV23,PV23,PV23,0.0315
+fresh,fresh-PV30-0.jpg,tomato,PV30,uncertain,uncertain,PV34,0.0272
+fresh,fresh-PV30-1.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0241
+fresh,fresh-PV30-10.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0304
+fresh,fresh-PV30-11.jpg,tomato,PV30,PV30,PV30,PV30,0.0253
+fresh,fresh-PV30-12.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0363
+fresh,fresh-PV30-13.jpg,tomato,PV30,uncertain,uncertain,PV32,0.0227
+fresh,fresh-PV30-14.jpg,tomato,PV30,PV30,PV30,PV30,0.0201
+fresh,fresh-PV30-15.jpg,tomato,PV30,PV32,PV32,PV32,0.0186
+fresh,fresh-PV30-16.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0213
+fresh,fresh-PV30-17.jpg,tomato,PV30,uncertain,uncertain,PV30,0.0362
+fresh,fresh-PV30-18.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0264
+fresh,fresh-PV30-19.jpg,tomato,PV30,PV30,PV30,PV30,0.0196
+fresh,fresh-PV30-2.jpg,tomato,PV30,invalid,uncertain,uncertain,0.2718
+fresh,fresh-PV30-20.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0218
+fresh,fresh-PV30-21.jpg,tomato,PV30,PV32,uncertain,PV32,0.0207
+fresh,fresh-PV30-22.jpg,tomato,PV30,PV30,PV30,PV30,0.0213
+fresh,fresh-PV30-23.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0288
+fresh,fresh-PV30-24.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0194
+fresh,fresh-PV30-3.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.019
+fresh,fresh-PV30-4.jpg,tomato,PV30,PV30,PV30,PV30,0.0267
+fresh,fresh-PV30-5.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.021
+fresh,fresh-PV30-6.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.0542
+fresh,fresh-PV30-7.jpg,tomato,PV30,PV23,PV23,uncertain,0.0355
+fresh,fresh-PV30-8.jpg,tomato,PV30,uncertain,uncertain,uncertain,0.033
+fresh,fresh-PV30-9.jpg,tomato,PV30,invalid,PV30,PV30,0.0307
+fresh,fresh-PV32-0.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0237
+fresh,fresh-PV32-1.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0539
+fresh,fresh-PV32-10.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.026
+fresh,fresh-PV32-11.jpg,tomato,PV32,invalid,uncertain,uncertain,0.0277
+fresh,fresh-PV32-12.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0291
+fresh,fresh-PV32-13.jpg,tomato,PV32,IP27,uncertain,uncertain,0.0213
+fresh,fresh-PV32-14.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0448
+fresh,fresh-PV32-15.jpg,tomato,PV32,PV32,PV32,PV32,0.0423
+fresh,fresh-PV32-16.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0193
+fresh,fresh-PV32-17.jpg,tomato,PV32,IP55,uncertain,uncertain,0.0227
+fresh,fresh-PV32-18.jpg,tomato,PV32,PV30,uncertain,PV30,0.0259
+fresh,fresh-PV32-2.jpg,tomato,PV32,IP68,uncertain,uncertain,0.0442
+fresh,fresh-PV32-20.jpg,tomato,PV32,PV32,PV32,PV32,0.0595
+fresh,fresh-PV32-21.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0204
+fresh,fresh-PV32-22.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0295
+fresh,fresh-PV32-23.jpg,tomato,PV32,PV32,PV32,PV32,0.0455
+fresh,fresh-PV32-24.jpg,tomato,PV32,PV32,PV32,PV32,0.0656
+fresh,fresh-PV32-3.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0332
+fresh,fresh-PV32-4.jpg,tomato,PV32,uncertain,uncertain,PV29,0.0314
+fresh,fresh-PV32-5.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0244
+fresh,fresh-PV32-6.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0354
+fresh,fresh-PV32-7.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0447
+fresh,fresh-PV32-8.jpg,tomato,PV32,uncertain,uncertain,uncertain,0.0546
+fresh,fresh-PV32-9.jpg,tomato,PV32,PV23,PV23,uncertain,0.0338
+negative,test/tiny-145-12.jpg,tomato,invalid,,,invalid,0.0167
+negative,test/tiny-85-18.jpg,tomato,invalid,,,invalid,0.0155
+negative,test/tiny-40-0.jpg,tomato,invalid,,,invalid,0.0143
+negative,test/tiny-148-18.jpg,tomato,invalid,,,invalid,0.013
+negative,test/tiny-144-19.jpg,tomato,invalid,,,invalid,0.0114
+negative,test/tiny-52-18.jpg,tomato,invalid,,,invalid,0.0144
+negative,test/imagenette-9-100.jpg,tomato,invalid,,,uncertain,0.0223
+negative,test/tiny-124-17.jpg,tomato,invalid,,,invalid,0.0133
+negative,test/imagenette-9-89.jpg,tomato,invalid,,,invalid,0.0139
+negative,test/tiny-40-5.jpg,tomato,invalid,,,invalid,0.0217
+negative,test/tiny-0-16.jpg,tomato,invalid,,,invalid,0.02
+negative,test/tiny-92-18.jpg,tomato,invalid,,,invalid,0.0209
+negative,test/tiny-140-1.jpg,tomato,invalid,,,invalid,0.0148
+negative,test/tiny-58-17.jpg,tomato,invalid,,,invalid,0.0136
+negative,test/tiny-131-16.jpg,tomato,invalid,,,invalid,0.0162
+negative,test/tiny-37-17.jpg,tomato,invalid,,,invalid,0.0156
+negative,test/tiny-66-16.jpg,tomato,invalid,,,invalid,0.0143
+negative,test/tiny-100-13.jpg,tomato,invalid,,,invalid,0.0125
+negative,test/tiny-70-17.jpg,tomato,invalid,,,invalid,0.0159
+negative,test/tiny-88-18.jpg,tomato,invalid,,,invalid,0.0154
+negative,test/tiny-105-14.jpg,tomato,invalid,,,invalid,0.0123
+negative,test/tiny-80-13.jpg,tomato,invalid,,,invalid,0.0123
+negative,test/tiny-72-19.jpg,tomato,invalid,,,invalid,0.0139
+negative,test/imagenette-7-105.jpg,tomato,invalid,,,invalid,0.0155
+negative,test/imagenette-9-90.jpg,tomato,invalid,,,invalid,0.0128
+negative,test/tiny-60-15.jpg,tomato,invalid,,,invalid,0.0155
+negative,test/tiny-95-14.jpg,tomato,invalid,,,invalid,0.0117
+negative,test/tiny-100-10.jpg,tomato,invalid,,,invalid,0.012
+negative,test/tiny-50-11.jpg,tomato,invalid,,,invalid,0.014
+negative,test/imagenette-8-109.jpg,tomato,invalid,,,invalid,0.0141
+negative,test/tiny-110-1.jpg,tomato,invalid,,,invalid,0.0158
+negative,test/tiny-161-19.jpg,tomato,invalid,,,invalid,0.0126
+negative,test/tiny-45-16.jpg,tomato,invalid,,,invalid,0.0114
+negative,test/tiny-155-2.jpg,tomato,invalid,,,invalid,0.0154
+negative,test/tiny-160-17.jpg,tomato,invalid,,,invalid,0.0121
+negative,test/tiny-118-17.jpg,tomato,invalid,,,invalid,0.0134
+negative,test/tiny-77-16.jpg,tomato,invalid,,,invalid,0.0119
+negative,test/tiny-50-17.jpg,tomato,invalid,,,invalid,0.0121
+negative,test/tiny-30-15.jpg,tomato,invalid,,,invalid,0.0121
+negative,test/tiny-55-15.jpg,tomato,invalid,,,invalid,0.0123
+negative,test/tiny-90-12.jpg,tomato,invalid,,,invalid,0.0132
+negative,test/tiny-69-19.jpg,tomato,invalid,,,invalid,0.0114
+negative,test/tiny-162-18.jpg,tomato,invalid,,,invalid,0.0108
+negative,test/tiny-135-6.jpg,tomato,invalid,,,invalid,0.0126
+negative,test/tiny-142-17.jpg,tomato,invalid,,,invalid,0.0118
+negative,test/tiny-150-6.jpg,tomato,invalid,,,invalid,0.0124
+negative,test/tiny-32-18.jpg,tomato,invalid,,,invalid,0.0135
+negative,test/imagenette-3-98.jpg,tomato,invalid,,,invalid,0.014
+negative,test/tiny-49-17.jpg,tomato,invalid,,,invalid,0.0125
+negative,test/tiny-105-6.jpg,tomato,invalid,,,invalid,0.0136
+negative,test/tiny-30-13.jpg,tomato,invalid,,,invalid,0.0123
+negative,test/tiny-80-12.jpg,tomato,invalid,,,invalid,0.0124
+negative,test/tiny-40-11.jpg,tomato,invalid,,,invalid,0.0136
+negative,test/tiny-130-3.jpg,tomato,invalid,,,invalid,0.0111
+negative,test/tiny-145-0.jpg,tomato,invalid,,,invalid,0.0125
+negative,test/tiny-149-18.jpg,tomato,invalid,,,invalid,0.0125
+negative,test/tiny-75-2.jpg,tomato,invalid,,,invalid,0.0133
+negative,test/tiny-154-18.jpg,tomato,invalid,,,invalid,0.0115
+negative,test/tiny-45-1.jpg,tomato,invalid,,,invalid,0.0122
+negative,test/tiny-5-16.jpg,tomato,invalid,,,invalid,0.0142
+negative,test/tiny-135-17.jpg,tomato,invalid,,,invalid,0.0146
+negative,test/tiny-130-11.jpg,tomato,invalid,,,invalid,0.0138
+negative,test/tiny-5-11.jpg,tomato,invalid,,,invalid,0.0116
+negative,test/imagenette-4-89.jpg,tomato,invalid,,,invalid,0.013
+negative,test/tiny-35-16.jpg,tomato,invalid,,,invalid,0.0141
+negative,test/tiny-43-16.jpg,tomato,invalid,,,invalid,0.0121
+negative,test/tiny-90-17.jpg,tomato,invalid,,,invalid,0.0127
+negative,test/imagenette-4-96.jpg,tomato,invalid,,,invalid,0.0125
+negative,test/tiny-114-18.jpg,tomato,invalid,,,invalid,0.0191
+negative,test/imagenette-5-95.jpg,tomato,invalid,,,invalid,0.0202
+negative,test/tiny-85-6.jpg,tomato,invalid,,,invalid,0.018
+negative,test/tiny-5-4.jpg,tomato,invalid,,,invalid,0.0191
+negative,test/imagenette-2-90.jpg,tomato,invalid,,,invalid,0.0198
+negative,test/tiny-60-9.jpg,tomato,invalid,,,invalid,0.019
+negative,test/tiny-40-4.jpg,tomato,invalid,,,invalid,0.0202
+negative,test/tiny-145-14.jpg,tomato,invalid,,,invalid,0.0154
+negative,test/tiny-65-17.jpg,tomato,invalid,,,invalid,0.0163
+negative,test/tiny-91-19.jpg,tomato,invalid,,,invalid,0.0163
+negative,test/tiny-130-14.jpg,tomato,invalid,,,invalid,0.0142
+negative,test/imagenette-3-92.jpg,tomato,invalid,,,invalid,0.018
+negative,test/imagenette-5-106.jpg,tomato,invalid,,,invalid,0.0158
+negative,test/tiny-151-16.jpg,tomato,invalid,,,invalid,0.0141
+negative,test/tiny-82-17.jpg,tomato,invalid,,,invalid,0.0128
+negative,test/tiny-140-16.jpg,tomato,invalid,,,invalid,0.015
+negative,test/tiny-121-19.jpg,tomato,invalid,,,invalid,0.0153
+negative,test/tiny-61-18.jpg,tomato,invalid,,,invalid,0.0163
+negative,test/tiny-30-0.jpg,tomato,invalid,,,invalid,0.0143
+negative,test/tiny-38-17.jpg,tomato,invalid,,,invalid,0.0144
+negative,test/tiny-150-13.jpg,tomato,invalid,,,invalid,0.014
+negative,test/tiny-50-19.jpg,tomato,invalid,,,invalid,0.014
+negative,test/tiny-139-19.jpg,tomato,invalid,,,invalid,0.0131
+negative,test/tiny-127-18.jpg,tomato,invalid,,,invalid,0.0148
+negative,test/tiny-5-2.jpg,tomato,invalid,,,invalid,0.0137
+negative,test/imagenette-7-93.jpg,tomato,invalid,,,invalid,0.0139
+negative,test/tiny-40-8.jpg,tomato,invalid,,,invalid,0.0134
+negative,test/tiny-125-14.jpg,tomato,invalid,,,invalid,0.0124
+negative,test/imagenette-4-99.jpg,tomato,invalid,,,invalid,0.0161
+negative,test/tiny-20-3.jpg,tomato,invalid,,,invalid,0.013
+negative,test/tiny-143-18.jpg,tomato,invalid,,,invalid,0.0123
+negative,test/tiny-65-6.jpg,tomato,invalid,,,invalid,0.0132

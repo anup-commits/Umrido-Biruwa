@@ -1,0 +1,32 @@
+﻿file,reference,split,http,code,seconds
+leaf,PV30,test,200,NONE,0.0688
+Potato___Late_blight,PV23,train,200,PV23,0.0259
+Tomato___healthy,PV31,train,200,PV31,0.0275
+aphid,IP25,external,200,IP25,0.248
+dog,invalid,external,422,invalid,0.0654
+Potato___Early_blight,PV21,train,200,PV21,0.0228
+Tomato___Late_blight,PV32,train,200,PV32,0.0256
+PlantDoc-Dataset-master/test/Apple Scab Leaf/052609%20Hartman%20Crabapple%20scab%20single%20leaf.JPG.jpg,field,external,200,PV1,0.0301
+PlantDoc-Dataset-master/test/Apple leaf/20180511_090912-14gtw8a-e1526047952754.jpg,field,external,200,NONE,0.2875
+PlantDoc-Dataset-master/test/Apple rust leaf/0605_Rust-induced_leafspot.jpg,field,external,200,NONE,0.0237
+PlantDoc-Dataset-master/test/Bell_pepper leaf spot/000.jpg,field,external,200,NONE,0.0381
+PlantDoc-Dataset-master/test/Bell_pepper leaf/GREEN%20BELL%20PLANT%20YELLOW%20LEAF.JPG.jpg,field,external,200,PV19,0.0385
+PlantDoc-Dataset-master/test/Blueberry leaf/leaf-blueberry-15281271.jpg,field,external,200,NONE,0.0548
+PlantDoc-Dataset-master/test/Cherry leaf/fc729af279e9087d00bd32d89a1552a756a3ad9de7f2b_1260x1260.jpg,field,external,200,PV4,0.0489
+PlantDoc-Dataset-master/test/Corn Gray leaf spot/strom5.jpg,field,external,200,PV8,0.0347
+PlantDoc-Dataset-master/test/Corn leaf blight/Corn-SCLB-2017-1.jpg,field,external,422,invalid,0.0227
+PlantDoc-Dataset-master/test/Corn rust leaf/393.jpg,field,external,422,invalid,0.0185
+PlantDoc-Dataset-master/test/Peach leaf/stock-photo-peach-leaf-isolated-on-white-background-281097503.jpg,field,external,200,PV18,0.0587
+PlantDoc-Dataset-master/test/Potato leaf late blight/1421_0.jpeg?itok=FMtmgePj.jpg,field,external,200,PV21,0.0341
+PlantDoc-Dataset-master/test/Raspberry leaf/depositphotos_1323551-stock-photo-raspberry-leaves.jpg,field,external,200,PV24,0.0544
+PlantDoc-Dataset-master/test/Soyabean leaf/stock-photo-fresh-soy-leaves-isolated-on-white-94266130.jpg,field,external,200,PV5,0.0283
+PlantDoc-Dataset-master/test/Strawberry leaf/strawberry-leaf-22360816.jpg,field,external,200,PV27,0.0594
+PlantDoc-Dataset-master/test/Tomato Early blight leaf/Shoemaker_7068.JPG.jpg,field,external,200,PV32,0.0378
+PlantDoc-Dataset-master/test/Tomato Septoria leaf spot/6134794031202304.jpeg.jpg,field,external,200,NONE,0.045
+PlantDoc-Dataset-master/test/Tomato leaf bacterial spot/Tom_Bact3.jpg,field,external,200,NONE,0.0269
+PlantDoc-Dataset-master/test/Tomato leaf late blight/E%29Tomato-late-blight-foliar.jpg,field,external,200,NONE,0.026
+PlantDoc-Dataset-master/test/Tomato leaf mosaic virus/ill-tomato-of-tomato-mosaic-virus-DBE17N.jpg,field,external,200,NONE,0.0359
+PlantDoc-Dataset-master/test/Tomato leaf yellow virus/glyphosate.jpg,field,external,200,PV38,0.0316
+PlantDoc-Dataset-master/test/Tomato mold leaf/49%20Leafmold%20Bottom.jpg,field,external,200,PV32,0.0284
+PlantDoc-Dataset-master/test/grape leaf black rot/Black%20rot%20on%20foliage2.jpg,field,external,200,PV12,0.0447
+PlantDoc-Dataset-master/test/grape leaf/grape-leaf-14309623.jpg,field,external,200,PV14,0.0481

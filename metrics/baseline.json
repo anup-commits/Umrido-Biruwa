@@ -1,0 +1,84 @@
+{
+  "pv": {
+    "n": 10702,
+    "correct": 10425,
+    "top1": 97.41,
+    "returned": 9976,
+    "correct_returned": 9797,
+    "coverage": 93.22,
+    "accuracy_when_returned": 98.21
+  },
+  "ip": {
+    "n": 22617,
+    "correct": 14264,
+    "top1": 63.07,
+    "returned": 11873,
+    "correct_returned": 9856,
+    "coverage": 52.5,
+    "accuracy_when_returned": 83.01
+  },
+  "rice": {
+    "n": 24,
+    "correct": 21,
+    "top1": 87.5,
+    "returned": 22,
+    "correct_returned": 21,
+    "coverage": 91.67,
+    "accuracy_when_returned": 95.45
+  },
+  "API PlantDoc": {
+    "n": 35,
+    "exact": 1,
+    "uncertain": 23,
+    "rejected": 4
+  },
+  "API ip": {
+    "n": 12,
+    "exact": 4,
+    "uncertain": 5,
+    "rejected": 1
+  },
+  "API negative": {
+    "n": 1,
+    "exact": 1,
+    "uncertain": 0,
+    "rejected": 1
+  },
+  "API pv": {
+    "n": 12,
+    "exact": 12,
+    "uncertain": 0,
+    "rejected": 0
+  },
+  "API rice": {
+    "n": 12,
+    "exact": 11,
+    "uncertain": 1,
+    "rejected": 0
+  },
+  "API seg": {
+    "n": 4,
+    "exact": 0,
+    "uncertain": 3,
+    "rejected": 1
+  },
+  "API wild": {
+    "n": 40,
+    "exact": 1,
+    "uncertain": 32,
+    "rejected": 3
+  },
+  "latency_seconds": {
+    "n": 116,
+    "median": 0.03395,
+    "p95": 0.10579999999999999,
+    "max": 0.2154,
+    "mean": 0.0452448275862069
+  },
+  "split_sizes": {
+    "train": 86606,
+    "val": 9672,
+    "test": 33343
+  },
+  "chosen_epoch": 14
+}

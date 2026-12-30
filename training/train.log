@@ -1,0 +1,20 @@
+21:31:56 0 chunks left
+pv 54305
+ip 129527
+rice 129647
+doc 131989
+epoch 1 validation macro recall 0.54151 21:32:23
+epoch 2 validation macro recall 0.57645 21:32:31
+epoch 3 validation macro recall 0.60071 21:32:39
+epoch 4 validation macro recall 0.61295 21:32:47
+epoch 5 validation macro recall 0.62495 21:32:55
+epoch 6 validation macro recall 0.63171 21:33:02
+epoch 7 validation macro recall 0.63664 21:33:10
+epoch 8 validation macro recall 0.63634 21:33:17
+epoch 9 validation macro recall 0.64731 21:33:22
+epoch 10 validation macro recall 0.64944 21:33:30
+epoch 11 validation macro recall 0.64689 21:33:37
+epoch 12 validation macro recall 0.64944 21:33:42
+epoch 13 validation macro recall 0.65341 21:33:49
+epoch 14 validation macro recall 0.65675 21:33:56
+sizes 88815 9793 33343

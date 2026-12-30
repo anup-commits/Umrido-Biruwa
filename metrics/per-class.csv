@@ -1,0 +1,144 @@
+﻿code,label,training,validation,test,top1 correct,top1 percent,correct after guard,abstain or reject
+PV1,Apple___Apple_scab,557,29,127,122,96.06,117,7
+PV2,Apple___Black_rot,452,23,146,145,99.32,131,14
+PV3,Apple___Cedar_apple_rust,287,15,52,51,98.08,49,3
+PV4,Apple___healthy,1365,71,284,278,97.89,272,8
+PV5,Blueberry___healthy,1219,64,324,324,100.0,323,1
+PV6,Cherry_(including_sour)___healthy,740,38,123,123,100.0,122,1
+PV7,Cherry_(including_sour)___Powdery_mildew,792,41,219,218,99.54,211,7
+PV8,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,445,23,107,96,89.72,93,4
+PV9,Corn_(maize)___Common_rust_,1027,54,217,215,99.08,184,31
+PV10,Corn_(maize)___healthy,867,45,250,250,100.0,221,29
+PV11,Corn_(maize)___Northern_Leaf_Blight,897,47,220,206,93.64,176,31
+PV12,Grape___Black_rot,1015,53,168,160,95.24,160,4
+PV13,Grape___Esca_(Black_Measles),1045,54,284,278,97.89,275,4
+PV14,Grape___healthy,361,19,100,98,98.0,98,0
+PV15,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),829,43,204,203,99.51,201,2
+PV16,Orange___Haunglongbing_(Citrus_greening),4301,226,980,979,99.9,977,2
+PV17,Peach___Bacterial_spot,1668,87,542,537,99.08,490,48
+PV18,Peach___healthy,373,19,71,68,95.77,68,1
+PV19,"Pepper,_bell___Bacterial_spot",849,44,166,156,93.98,142,20
+PV20,"Pepper,_bell___healthy",1186,62,283,280,98.94,279,3
+PV21,Potato___Early_blight,895,47,164,158,96.34,152,9
+PV22,Potato___healthy,114,6,32,26,81.25,26,0
+PV23,Potato___Late_blight,839,44,212,197,92.92,178,26
+PV24,Raspberry___healthy,305,16,162,151,93.21,151,1
+PV25,Soybean___healthy,3966,208,973,969,99.59,964,7
+PV26,Squash___Powdery_mildew,1502,79,378,378,100.0,370,8
+PV27,Strawberry___healthy,441,23,80,80,100.0,80,0
+PV28,Strawberry___Leaf_scorch,864,45,200,199,99.5,181,19
+PV29,Tomato___Bacterial_spot,1703,89,436,421,96.56,371,57
+PV30,Tomato___Early_blight,821,43,215,171,79.53,135,54
+PV31,Tomato___healthy,1247,65,328,323,98.48,317,8
+PV32,Tomato___Late_blight,1549,81,372,357,95.97,271,91
+PV33,Tomato___Leaf_Mold,822,43,172,164,95.35,132,37
+PV34,Tomato___Septoria_leaf_spot,1494,78,337,316,93.77,198,125
+PV35,Tomato___Spider_mites Two-spotted_spider_mite,1291,67,320,307,95.94,285,27
+PV36,Tomato___Target_Spot,1061,55,288,258,89.58,238,29
+PV37,Tomato___Tomato_mosaic_virus,334,17,66,62,93.94,57,7
+PV38,Tomato___Tomato_Yellow_Leaf_Curl_Virus,4110,216,1100,1076,97.82,1062,25
+IP1,rice leaf roller,668,111,335,239,71.34,143,181
+IP2,rice leaf caterpillar,292,48,147,46,31.29,17,111
+IP3,paddy stem maggot,156,26,79,22,27.85,4,64
+IP4,asiatic rice borer,631,106,316,164,51.9,90,200
+IP5,yellow rice borer,302,50,152,78,51.32,49,94
+IP6,rice gall midge,303,51,152,87,57.24,58,85
+IP7,Rice Stemfly,221,37,111,60,54.05,30,75
+IP8,brown plant hopper,500,83,251,99,39.44,41,174
+IP9,white backed plant hopper,535,90,268,120,44.78,57,176
+IP10,small brown plant hopper,331,56,166,68,40.96,26,114
+IP11,rice water weevil,513,86,257,160,62.26,93,148
+IP12,rice leafhopper,242,40,122,40,32.79,31,66
+IP13,grain spreader thrips,103,18,52,29,55.77,18,31
+IP14,rice shell pest,245,41,123,26,21.14,11,82
+IP15,grub,516,86,258,219,84.88,158,97
+IP16,mole cricket,989,165,495,457,92.32,378,111
+IP17,wireworm,532,88,267,198,74.16,64,194
+IP18,white margined moth,88,14,45,18,40.0,13,27
+IP19,black cutworm,512,85,257,128,49.81,49,196
+IP20,large cutworm,294,49,148,32,21.62,8,125
+IP21,yellow cutworm,287,48,144,35,24.31,14,116
+IP22,red spider,317,53,159,84,52.83,19,118
+IP23,corn borer,1018,170,510,307,60.2,194,279
+IP24,army worm,642,107,322,117,36.34,28,271
+IP25,aphids,2456,409,1229,814,66.23,476,668
+IP26,Potosiabre vitarsis,339,56,170,134,78.82,103,58
+IP27,peach borer,414,69,208,151,72.6,104,90
+IP28,english grain aphid,392,65,197,57,28.93,28,147
+IP29,green bug,195,32,98,17,17.35,4,81
+IP30,bird cherry-oataphid,424,71,213,63,29.58,21,169
+IP31,wheat blossom midge,291,48,146,116,79.45,87,57
+IP32,penthaleus major,139,24,70,29,41.43,11,51
+IP33,longlegged spider mite,147,24,74,34,45.95,11,55
+IP34,wheat phloeothrips,175,29,88,54,61.36,24,58
+IP35,wheat sawfly,203,34,102,53,51.96,37,58
+IP36,cerodonta denticornis,82,13,42,17,40.48,14,23
+IP37,beet fly,62,10,32,7,21.88,5,19
+IP38,flea beetle,473,79,237,165,69.62,142,75
+IP39,cabbage army worm,513,85,257,75,29.18,31,197
+IP40,beet army worm,962,160,482,252,52.28,100,340
+IP41,Beet spot flies,179,30,90,47,52.22,22,64
+IP42,meadow moth,162,27,81,48,59.26,36,41
+IP43,beet weevil,184,31,93,45,48.39,31,46
+IP44,sericaorient alismots chulsky,114,19,58,33,56.9,26,24
+IP45,alfalfa weevil,314,52,158,65,41.14,26,126
+IP46,flax budworm,639,107,320,96,30.0,32,247
+IP47,alfalfa plant bug,393,66,197,70,35.53,36,114
+IP48,tarnished plant bug,492,82,246,82,33.33,45,133
+IP49,Locustoidea,836,139,419,324,77.33,268,135
+IP50,lytta polita,392,65,197,81,41.12,62,75
+IP51,legume blister beetle,845,141,423,297,70.21,244,134
+IP52,blister beetle,1138,189,570,345,60.53,245,228
+IP53,therioaphis maculata Buckton,156,26,78,7,8.97,2,68
+IP54,odontothrips loti,106,17,54,23,42.59,17,28
+IP55,Thrips,527,88,264,77,29.17,27,200
+IP56,alfalfa seed chalcid,111,18,56,16,28.57,5,43
+IP57,Pieris canidia,280,47,140,124,88.57,120,17
+IP58,Apolygus lucorum,228,38,115,29,25.22,17,79
+IP59,Limacodidae,840,139,421,321,76.25,208,190
+IP60,Viteus vitifoliae,212,35,107,45,42.06,22,78
+IP61,Colomerus vitis,105,18,53,18,33.96,10,33
+IP62,Brevipoalpus lewisi McGregor,47,8,24,13,54.17,9,14
+IP63,oides decempunctata,169,29,85,78,91.76,76,8
+IP64,Polyphagotars onemus latus,50,8,26,7,26.92,7,13
+IP65,Pseudococcus comstocki Kuwana,184,30,93,53,56.99,33,49
+IP66,parathrene regalis,84,14,42,23,54.76,17,21
+IP67,Ampelophaga,458,76,230,155,67.39,86,135
+IP68,Lycorma delicatula,3185,530,1594,1308,82.06,1049,496
+IP69,Xylotrechus,690,115,345,259,75.07,219,97
+IP70,Cicadella viridis,767,128,384,278,72.4,232,107
+IP71,Miridae,3048,508,1525,1105,72.46,835,555
+IP72,Trialeurodes vaporariorum,415,69,208,151,72.6,109,90
+IP73,Erythroneura apicalis,42,7,22,13,59.09,8,11
+IP74,Papilio xuthus,269,45,135,124,91.85,106,28
+IP75,Panonchus citri McGregor,231,38,116,80,68.97,59,50
+IP76,Phyllocoptes oleiverus ashmead,103,17,52,30,57.69,24,25
+IP77,Icerya purchasi Maskell,433,72,217,165,76.04,115,95
+IP78,Unaspis yanonensis,251,42,126,76,60.32,58,60
+IP79,Ceroplastes rubens,154,26,78,62,79.49,37,39
+IP80,Chrysomphalus aonidum,135,22,68,39,57.35,28,35
+IP81,Parlatoria zizyphus Lucus,44,7,23,13,56.52,11,7
+IP82,Nipaecoccus vastalor,59,10,30,13,43.33,11,14
+IP83,Aleurocanthus spiniferus,414,68,208,178,85.58,131,72
+IP84,Tetradacus c Bactrocera minax,232,39,117,77,65.81,60,40
+IP85,Dacus dorsalis(Hendel),263,44,132,88,66.67,58,64
+IP86,Bactrocera tsuneonis,100,17,51,16,31.37,8,35
+IP87,Prodenia litura,782,130,392,226,57.65,81,297
+IP88,Adristyrannus,186,31,94,51,54.26,29,57
+IP89,Phyllocnistis citrella Stainton,242,40,122,73,59.84,38,79
+IP90,Toxoptera citricidus,113,19,57,15,26.32,6,45
+IP91,Toxoptera aurantii,135,23,68,31,45.59,14,49
+IP92,Aphis citricola Vander Goot,210,35,106,59,55.66,34,60
+IP93,Scirtothrips dorsalis Hood,484,80,242,143,59.09,90,136
+IP94,Dasineura sp,303,50,152,59,38.82,18,121
+IP95,Lawana imitata Melichar,346,58,174,128,73.56,86,77
+IP96,Salurnis marginella Guerr,292,48,147,106,72.11,73,57
+IP97,Deporaus marginatus Pascoe,126,21,63,32,50.79,19,39
+IP98,Chlumetia transversa,183,30,92,42,45.65,19,64
+IP99,Mango flat beak leafhopper,55,10,28,9,32.14,5,18
+IP100,Rhytidodera bowrinii white,333,55,167,94,56.29,76,69
+IP101,Sternochetus frigidus,274,46,138,82,59.42,49,77
+IP102,Cicadellidae,3444,573,1723,1373,79.69,1212,408
+RI1,Rice - Bacterial leaf blight,30,2,8,8,100.0,8,0
+RI2,Rice - Brown spot,30,2,8,6,75.0,6,0
+RI3,Rice - Leaf smut,30,2,8,7,87.5,6,1

@@ -1,0 +1,13 @@
+model,file,expected_plant,expected_code,plant,code,status,failure,seconds
+31b,0a7d472d5da53b94.jpg,maize,PV11,,,,provider_quota,1.069
+31b,98d52f733e1e23c5.jpg,tomato,PV30,,,,provider_quota,0.522
+31b,3d3138f3516aa576.jpg,cauliflower,,,,,provider_quota,0.466
+26b,0a7d472d5da53b94.jpg,maize,PV11,,,,provider_quota,1.139
+26b,98d52f733e1e23c5.jpg,tomato,PV30,,,,provider_quota,0.782
+26b,3d3138f3516aa576.jpg,cauliflower,,,,,provider_quota,0.405
+particle,0a7d472d5da53b94.jpg,maize,PV11,,,,provider_response,41.473
+particle,98d52f733e1e23c5.jpg,tomato,PV30,,,,provider_quota,0.82
+particle,3d3138f3516aa576.jpg,cauliflower,,,,,provider_quota,0.603
+nano,0a7d472d5da53b94.jpg,maize,PV11,,,,provider_timeout,30.324
+nano,98d52f733e1e23c5.jpg,tomato,PV30,,,,provider_timeout,30.3
+nano,3d3138f3516aa576.jpg,cauliflower,,,,,provider_timeout,30.183

@@ -1,0 +1,40 @@
+filename,expected_crop,expected_disease,expected_pest,source_url,annotation_reliability
+rice_brown_spot/DSC_0332.JPG,rice,brown spot,,https://archive.ics.uci.edu/dataset/486/rice+leaf+diseases,dataset folder label + visual check
+rice_brown_spot/DSC_0333.JPG,rice,brown spot,,https://archive.ics.uci.edu/dataset/486/rice+leaf+diseases,dataset folder label + visual check
+rice_brown_spot/DSC_0337.JPG,rice,brown spot,,https://archive.ics.uci.edu/dataset/486/rice+leaf+diseases,dataset folder label + visual check
+rice_brown_spot/DSC_0391.jpg,rice,brown spot,,https://archive.ics.uci.edu/dataset/486/rice+leaf+diseases,dataset folder label + visual check
+rice_brown_spot/DSC_0394.jpg,rice,brown spot,,https://archive.ics.uci.edu/dataset/486/rice+leaf+diseases,dataset folder label + visual check
+tomato_early_blight/tomato_early_blight_1.jpg,tomato,early blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+tomato_early_blight/tomato_early_blight_2.jpg,tomato,early blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+tomato_early_blight/tomato_early_blight_3.jpg,tomato,early blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+tomato_early_blight/tomato_early_blight_4.jpg,tomato,early blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+tomato_early_blight/tomato_early_blight_5.jpg,tomato,early blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+potato_late_blight/potato_late_blight_1.jpg,potato,late blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+potato_late_blight/potato_late_blight_2.jpg,potato,late blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+potato_late_blight/potato_late_blight_3.jpg,potato,late blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+potato_late_blight/potato_late_blight_4.jpg,potato,late blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+potato_late_blight/potato_late_blight_5.jpg,potato,late blight,,https://github.com/pratikkayal/PlantDoc-Dataset,dataset folder label + visual check
+healthy_plants/healthy_apple_1.jpg,apple,healthy,,https://github.com/spMohanty/PlantVillage-Dataset,dataset folder label + visual check
+healthy_plants/healthy_apple_2.jpg,apple,healthy,,https://github.com/spMohanty/PlantVillage-Dataset,dataset folder label + visual check
+healthy_plants/healthy_apple_3.jpg,apple,healthy,,https://github.com/spMohanty/PlantVillage-Dataset,dataset folder label + visual check
+healthy_plants/healthy_apple_4.jpg,apple,healthy,,https://github.com/spMohanty/PlantVillage-Dataset,dataset folder label + visual check
+healthy_plants/healthy_apple_5.jpg,apple,healthy,,https://github.com/spMohanty/PlantVillage-Dataset,dataset folder label + visual check
+aphids/aphids_1.jpg,,,aphids,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+aphids/aphids_2.jpg,,,aphids,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+aphids/aphids_3.jpg,,,aphids,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+aphids/aphids_4.jpg,,,aphids,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+aphids/aphids_5.jpg,,,aphids,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+caterpillar_feeding/caterpillar_1.jpg,,,caterpillar,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+caterpillar_feeding/caterpillar_2.jpg,,,caterpillar,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+caterpillar_feeding/caterpillar_3.jpg,,,caterpillar,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+caterpillar_feeding/caterpillar_4.jpg,,,caterpillar,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+caterpillar_feeding/caterpillar_5.jpg,,,caterpillar,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+unrelated_objects/ILSVRC2012_val_00007921.JPEG,,,,https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz,Imagenette class folder label
+unrelated_objects/n03394916_29580.JPEG,,,,https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz,Imagenette class folder label
+unrelated_objects/n03394916_29611.JPEG,,,,https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz,Imagenette class folder label
+unrelated_objects/n03394916_37571.JPEG,,,,https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz,Imagenette class folder label
+unrelated_objects/n03394916_49952.JPEG,,,,https://s3.amazonaws.com/fast-ai-imageclas/imagenette2-160.tgz,Imagenette class folder label
+cauliflower_pest/cauliflower_insect_larva_1.jpg,cauliflower,,green insect larva,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+cauliflower_pest/cauliflower_pest_2.jpg,cauliflower,,Ceutorhynchus assimilis,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+cauliflower_pest/cauliflower_pest_3.jpg,cauliflower,,Meligethes aeneus,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
+cauliflower_pest/cauliflower_pest_4.jpg,cauliflower,,whitefly,https://commons.wikimedia.org/wiki/Special:MediaSearch,visual verification; Commons title
